@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RoboCAD stored reference binding",
+  "type": "object",
+  "required": ["ref_text", "kind"],
+  "properties": {
+    "ref_text": { "type": "string", "description": "Role ref, named ref or selector text as written." },
+    "kind": { "enum": ["face", "edge", "vertex", "axis", "plane", "body"] },
+    "provenance": {
+      "type": "object",
+      "properties": { "feature": { "type": "string" }, "role": { "type": "string" } }
+    },
+    "selector": { "type": "string" },
+    "fingerprint": {
+      "type": "object",
+      "properties": {
+        "centroid": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+        "normal": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+        "axis": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+        "size": { "type": "number", "description": "area (face), length (edge)" }
+      }
+    },
+    "name": { "type": "string", "description": "User/AI-given name, if any." }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RoboCAD print profile",
+  "type": "object",
+  "properties": {
+    "nozzle": { "type": "number", "exclusiveMinimum": 0 },
+    "line_width": { "type": "number", "exclusiveMinimum": 0 },
+    "layer_height": { "type": "number", "exclusiveMinimum": 0 },
+    "min_wall": { "type": "number", "exclusiveMinimum": 0 },
+    "preferred_wall": { "type": "number", "exclusiveMinimum": 0 },
+    "min_feature": { "type": "number", "exclusiveMinimum": 0 },
+    "bed": {
+      "type": "object",
+      "properties": {
+        "x": { "type": ["number", "null"] },
+        "y": { "type": ["number", "null"] },
+        "z": { "type": ["number", "null"] }
+      }
+    },
+    "overhang_max_deg": { "type": "number", "minimum": 0, "maximum": 90 },
+    "hole_comp": { "type": "number", "minimum": 0 },
+    "fits": {
+      "type": "object",
+      "properties": {
+        "press": { "type": "number", "minimum": 0 },
+        "slip": { "type": "number", "minimum": 0 },
+        "loose": { "type": "number", "minimum": 0 }
+      }
+    }
+  }
+}

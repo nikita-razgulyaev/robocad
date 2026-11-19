@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+html, body, #root { height: 100%; margin: 0; }
+body { font-family: ui-sans-serif, system-ui, "Segoe UI", sans-serif; font-size: 13px; overflow: hidden; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #3a3f47; border-radius: 4px; }
+.panel-title { @apply text-[11px] uppercase tracking-wide text-neutral-400 px-2 py-1 border-b border-neutral-800; }
+.btn { @apply px-2 py-1 rounded border border-neutral-700 bg-neutral-800 hover:bg-neutral-700 disabled:opacity-40 disabled:hover:bg-neutral-800; }
+.btn-on { @apply bg-blue-700 border-blue-500 hover:bg-blue-600; }
+.dot-new { @apply inline-block w-2 h-2 rounded-full bg-blue-400 mr-1 align-middle; }

@@ -1,0 +1,27 @@
+# Glossary
+
+- **Actor** — who issued a command: `human` or `ai:<name>`.
+- **Binding** — stored resolution info for a reference: provenance + selector + fingerprint.
+- **Body** — solid result of features inside a part.
+- **Command layer** — the only way to change the model; shared by GUI and AI.
+- **Component (definition)** — reusable part or library item; placed as **instances**.
+- **Decision** — non-blocking question to the owner with options and a default.
+- **DOF** — degrees of freedom (sketch or mechanism).
+- **Feature** — modeling operation in the timeline; stores intent, not geometry.
+- **Fingerprint** — kind + centroid + normal/axis + size of an entity; used to re-find it.
+- **Frame** — origin + axis (+ x) built from refs; defines mates/joints.
+- **Header (`_hdr`)** — small session state attached to each response: rev, stop, msgs, warn, dec.
+- **Joint** — kinematic constraint between instances (revolute, prismatic, ...).
+- **Keep-out** — volume that must stay free (tool access, horn swing).
+- **Locked / human_owned** — element AI must not modify.
+- **Mechanism** — set of instances + joints with drivers; solved for poses.
+- **Pose** — values of joints; analysis/view state, not geometry.
+- **Port** — named connection geometry exposed by a component.
+- **Print profile** — nozzle, wall minimums, tolerances, bed, overhang limit.
+- **Provisional** — feature created using a decision's default, pending the owner's answer.
+- **Ref / selector** — semantic address of geometry (role, named, selector expression).
+- **Rev** — monotonically increasing model revision.
+- **Skeleton** — stick model of a mechanism used to design kinematics before parts.
+- **Step** — named group of commands; unit of undo.
+- **Sweep** — evaluating a mechanism across a joint range with checks.
+- **Suspended** — feature not evaluated because an upstream feature failed.

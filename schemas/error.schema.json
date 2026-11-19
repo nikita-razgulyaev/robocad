@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RoboCAD error data",
+  "type": "object",
+  "required": ["code", "detail", "retry_ok"],
+  "properties": {
+    "code": {
+      "type": "string",
+      "enum": ["E_INVALID_PARAM", "E_UNKNOWN_ID", "E_REF_UNRESOLVED", "E_REF_AMBIGUOUS", "E_SKETCH_OVER", "E_SKETCH_FAILED", "E_RECOMPUTE_FAILED", "E_PARAM_CYCLE", "E_LOCKED", "E_STOPPED", "E_STALE", "E_MECH_UNSOLVABLE", "E_LIMIT_EXCEEDED", "E_NOT_SUPPORTED"]
+    },
+    "detail": { "type": "string" },
+    "candidates": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["h", "desc"],
+        "properties": { "h": { "type": "string" }, "desc": { "type": "string" } }
+      }
+    },
+    "hint": { "type": "string" },
+    "retry_ok": { "type": "boolean" }
+  }
+}

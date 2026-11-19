@@ -1,0 +1,23 @@
+{
+  "name": "bracket_01",
+  "description": "Plate 40x30x5 with a 3.2 mm through hole at its center; widen the plate via parameter and verify recompute. Phase 1 acceptance scenario.",
+  "steps": [
+    { "method": "session.begin_step", "params": { "title": "Plate with hole" } },
+    { "method": "param.create", "params": { "name": "plate_w", "expr": "40 mm" } },
+    { "method": "sketch.create", "params": { "name": "plate_sketch", "plane": "XY" } },
+    { "method": "sketch.add", "params": { "sketch": "plate_sketch", "entities": [ { "t": "rect", "origin": [0, 0], "w": "plate_w", "h": "30 mm", "fix_origin": true } ] },
+      "expect": { "text_contains": "fully-constrained" } },
+    { "method": "feature.extrude", "params": { "profile": "plate_sketch", "distance": "5 mm", "mode": "new", "name": "Plate" },
+      "expect": { "metrics": { "Plate": { "vol": [6000.0, 0.01], "bbox": [[0, 0, 0], [40, 30, 5], 0.001] } } } },
+    { "method": "feature.hole", "params": { "face": "Plate.face(top)", "at": ["plate_w/2", "15 mm"], "diameter": "3.2 mm", "depth": "through" },
+      "expect": { "metrics": { "Plate": { "vol": [5959.79, 0.01] } } } },
+    { "method": "session.end_step", "params": {} },
+    { "method": "param.set", "params": { "name": "plate_w", "expr": "50 mm" },
+      "expect": { "metrics": { "Plate": { "vol": [7459.79, 0.01], "bbox": [[0, 0, 0], [50, 30, 5], 0.001] } } } },
+    { "method": "project.save", "params": {} },
+    { "method": "project.open", "params": {},
+      "expect": { "metrics": { "Plate": { "vol": [7459.79, 0.01] } } } },
+    { "method": "scene.query", "params": { "selector": "Plate.face(top)" },
+      "expect": { "text_contains": "planar z=5" } }
+  ]
+}

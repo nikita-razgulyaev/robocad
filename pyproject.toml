@@ -1,0 +1,43 @@
+[project]
+name = "robocad"
+version = "0.1.0"
+description = "Local parametric 3D CAD for 3D-printed robot parts, driven by GUI and AI through one command layer"
+requires-python = ">=3.12"
+dependencies = [
+  "build123d>=0.10",
+  "python-solvespace>=3.0",
+  "pydantic>=2.6",
+  "numpy",
+  "scipy",
+  "pillow",
+  "fastapi",
+  "uvicorn[standard]",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy", "httpx", "playwright==1.63.0"]
+gui = ["pywebview"]
+
+[project.scripts]
+robocad = "robocad.server.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["robocad*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/bench_viewport.py" = ["E501"]  # embedded JavaScript
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
