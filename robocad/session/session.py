@@ -98,6 +98,11 @@ class Session:
     autosave: bool = True
     decisions: list[Decision] = field(default_factory=list)
     mesh_cache: OrderedDict[tuple[str, float, float], MeshData] = field(default_factory=OrderedDict)
+    pose: dict[str, float] = field(default_factory=dict)  # текущие значения шарниров (не в истории)
+    pose_rev: int = 0
+    marker: int | None = None  # маркер таймлайна: сколько шагов активно (None — все)
+    references: dict[str, Any] = field(default_factory=dict)  # эталонные STL (name -> TriMesh), не часть модели
+    ref_rev: int = 0
 
     # ---- meshes ---------------------------------------------------------
     def mesh_for(self, body: str, tolerance: float, angular: float) -> tuple[str, MeshData]:
@@ -117,7 +122,7 @@ class Session:
     # ---- recompute ------------------------------------------------------
     def recompute(self) -> RecomputeResult:
         self.handles.clear()
-        self.result = self.recomputer.run(self.model, self.handles)
+        self.result = self.recomputer.run(self.model, self.handles, self.marker)
         return self.result
 
     def ref_context(self) -> RefContext:
@@ -152,6 +157,9 @@ class Session:
             "msgs": len(self.messages),
             "warn": warn,
             "dec": sum(1 for d in self.decisions if d.status == "pending"),
+            "pose": self.pose_rev,
+            "ref": self.ref_rev,
+            "marker": self.marker,
         }
 
     # ---- persistence -----------------------------------------------------

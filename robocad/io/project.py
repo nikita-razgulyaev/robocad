@@ -20,7 +20,7 @@ from robocad.errors import RoboCadError
 from robocad.model.state import new_state
 
 MANIFEST_KEYS = ("format_version", "name", "units", "next_ids")
-MODEL_KEYS = ("params", "parts", "names", "locks")
+MODEL_KEYS = ("params", "parts", "names", "locks", "robot")
 CACHE_DIR = ".cache"
 
 

@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: robocad
+Version: 0.1.0
+Summary: Local parametric 3D CAD for 3D-printed robot parts, driven by GUI and AI through one command layer
+Requires-Python: >=3.11
+Requires-Dist: build123d>=0.10
+Requires-Dist: python-solvespace>=3.0
+Requires-Dist: pydantic>=2.6
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: pillow
+Requires-Dist: fastapi
+Requires-Dist: uvicorn[standard]
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+Requires-Dist: httpx; extra == "dev"
+Requires-Dist: playwright==1.63.0; extra == "dev"
+Provides-Extra: gui
+Requires-Dist: pywebview; extra == "gui"

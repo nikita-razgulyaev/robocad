@@ -22,6 +22,7 @@ from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 from fastapi.staticfiles import StaticFiles
 
 from robocad.server.dispatcher import handle_ex
+from robocad.server.terminal import origin_allowed, serve_terminal
 from robocad.session.session import Session
 
 DEFAULT_HOST = "127.0.0.1"
@@ -133,6 +134,25 @@ def create_app(
             pass
         finally:
             hub.clients.discard(websocket)
+
+    @app.websocket("/term")
+    async def term(websocket: WebSocket) -> None:
+        """Встроенный терминал в папке проекта. Отдельный канал: ИИ-агент (он работает через /rpc) сюда не попадает."""
+        supplied = websocket.query_params.get("token", "")
+        if not hmac.compare_digest(supplied.encode(), secret.encode()):
+            await websocket.close(code=4401)
+            return
+        if os.environ.get("ROBOCAD_DISABLE_TERMINAL") or not origin_allowed(websocket.headers.get("origin"), websocket.url.port):
+            await websocket.close(code=4403)
+            return
+        project = getattr(hub.session, "project", None)
+        folder = str(getattr(project, "folder", "") or Path.home())
+        try:
+            cols = max(20, min(int(websocket.query_params.get("cols", "100")), 400))
+            rows = max(5, min(int(websocket.query_params.get("rows", "24")), 200))
+        except ValueError:
+            cols, rows = 100, 24
+        await serve_terminal(websocket, folder, cols, rows)
 
     dist = ui_dir if ui_dir is not None else default_ui_dir()
     if dist.is_dir():

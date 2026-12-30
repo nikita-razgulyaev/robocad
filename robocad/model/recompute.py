@@ -46,6 +46,9 @@ class RecomputeResult:
     sketches: dict[str, SketchSolution] = field(default_factory=dict)
     features: dict[str, FeatureResult] = field(default_factory=dict)
     param_error: RoboCadError | None = None
+    planes: dict[str, Frame] = field(default_factory=dict)  # конструкторские плоскости
+    deltas: dict[str, tuple[str, Shape, Shape]] = field(default_factory=dict)  # fid -> (тело, до, после)
+    consumed: set[str] = field(default_factory=set)  # тела, поглощённые булевой операцией
 
     @property
     def warnings(self) -> list[str]:
@@ -89,7 +92,7 @@ class Recomputer:
         return value
 
     # ------------------------------------------------------------------
-    def run(self, model: Model, handles: HandleTable) -> RecomputeResult:
+    def run(self, model: Model, handles: HandleTable, limit: int | None = None) -> RecomputeResult:
         result = RecomputeResult()
         try:
             result.values = evaluate_params(model.params)
@@ -103,8 +106,11 @@ class Recomputer:
         body_keys: dict[str, str] = {}
         ctx = RefContext(result.builds, model.state["names"], handles)
 
-        for _, feature in model.all_features():
+        for index, (_, feature) in enumerate(model.all_features()):
             fid = feature["id"]
+            if limit is not None and index >= limit:
+                result.features[fid] = FeatureResult("rolledback")  # после маркера таймлайна
+                continue
             if feature.get("suppressed"):
                 result.features[fid] = FeatureResult("suppressed")
                 continue
@@ -119,9 +125,14 @@ class Recomputer:
                 self._mark_failed(feature, failed)
                 continue
             names = self._names_for(feature, result.values)
+            before = {n: b.shape for n, b in result.builds.items()}
             try:
                 warnings = self._build(feature, names, result, ctx, body_keys)
                 result.features[fid] = FeatureResult("ok", warnings=warnings)
+                for n, b in result.builds.items():
+                    if n in before and b.shape is not before[n]:
+                        result.deltas[fid] = (n, before[n], b.shape)
+                        break
             except RoboCadError as exc:
                 carried = getattr(exc, "context_warnings", [])
                 result.features[fid] = FeatureResult("error", exc, warnings=carried)
@@ -143,7 +154,9 @@ class Recomputer:
     @staticmethod
     def _deps(feature: Feature) -> set[str]:
         deps: set[str] = set()
-        if feature["type"] == "extrude":
+        deps |= {str(d) for d in feature.get("deps", [])}
+        deps |= {str(t) for t in feature.get("targets", [])}
+        if feature["type"] in ("extrude", "revolve"):
             deps.add(str(feature["profile"]))
             if feature.get("target"):
                 deps.add(str(feature["target"]))
@@ -155,10 +168,12 @@ class Recomputer:
                 deps.add(role.group("feature"))
             elif selector:
                 deps.add(selector.group("scope"))
-            binding = feature.get("binding") or {}
-            body = binding.get("body")
-            if body:
-                deps.add(str(body))
+        bindings = [feature.get("binding"), feature.get("plane_binding"), feature.get("to_binding"), *feature.get("bindings", [])]
+        for binding in bindings:
+            if not binding:
+                continue
+            if binding.get("body"):
+                deps.add(str(binding["body"]))
             prov = binding.get("provenance")
             if prov:
                 deps.add(prov["feature"])
@@ -185,18 +200,29 @@ class Recomputer:
     ) -> list[str]:
         kind = feature["type"]
         if kind == "sketch":
-            return self._build_sketch(feature, names, result)
+            return self._build_sketch(feature, names, result, ctx)
         if kind == "extrude":
             return self._build_extrude(feature, names, result, ctx, body_keys)
         if kind == "hole":
             return self._build_hole(feature, names, result, ctx, body_keys)
+        from robocad.model import ops_build
+
+        if kind in ops_build.BUILDERS:
+            return ops_build.BUILDERS[kind](self, feature, names, result, ctx, body_keys)
         raise RoboCadError("E_NOT_SUPPORTED", f"feature type {kind!r} is not supported yet")
 
     def _build_sketch(
-        self, feature: Feature, names: dict[str, float], result: RecomputeResult
+        self,
+        feature: Feature,
+        names: dict[str, float],
+        result: RecomputeResult,
+        ctx: RefContext,
     ) -> list[str]:
-        key = _digest("sketch", feature, names)
-        solution = self._cached(key, lambda: solve_sketch(feature, names))
+        from robocad.model.ops_build import sketch_frame
+
+        frame = sketch_frame(feature, result, ctx)
+        key = _digest("sketch", feature, names, frame)
+        solution = self._cached(key, lambda: solve_sketch(feature, names, frame))
         result.sketches[feature["id"]] = solution
         return []
 
@@ -212,14 +238,32 @@ class Recomputer:
         solution = self._sketch_solution(sketch_ref, result)
         if not solution.loops:
             raise RoboCadError("E_INVALID_PARAM", f"sketch {sketch_ref} has no closed profile")
-        distance = evaluate(feature["distance"], names)
+        from robocad.model import ops_build
+
+        distance = evaluate(feature.get("distance", 0), names)
         symmetric = bool(feature.get("symmetric"))
         mode = feature.get("mode", "new")
-        key = _digest("extrude", feature, names, solution.frame, [lp for lp in solution.loops])
+        loops = list(solution.loops)
+        if feature.get("pick"):
+            from robocad.kernel.shape import select_loops
+
+            points = [(float(evaluate(u, names)), float(evaluate(v, names))) for u, v in feature["pick"]]
+            loops = select_loops(loops, points)
+            if not loops:
+                raise RoboCadError("E_INVALID_PARAM", "no closed profile contains the pick points", hint="pick points are in sketch coordinates")
+        targets: list[str] = []
+        if mode != "new":
+            targets = [str(t) for t in (feature.get("targets") or [])] or [self._target_body(feature, result)]
+            for t in targets:
+                if t not in result.builds:
+                    raise RoboCadError("E_UNKNOWN_ID", f"no body named {t!r} at this point of the history")
+        if feature.get("extent", "distance") != "distance":
+            distance, symmetric = ops_build.resolve_extent(feature, names, result, ctx, solution.frame, loops, targets, mode, distance)
+        key = _digest("extrude", feature, names, solution.frame, loops, distance, symmetric)
 
         def build_tool() -> tuple[Shape, dict[str, int]]:
-            tool = Shape.extrude(solution.loops, solution.frame, distance, symmetric)
-            return tool, tool.extrude_roles(solution.loops, solution.frame, distance, symmetric)
+            tool = Shape.extrude(loops, solution.frame, distance, symmetric)
+            return tool, tool.extrude_roles(loops, solution.frame, distance, symmetric)
 
         fid = feature["id"]
         if mode == "new":
@@ -230,24 +274,33 @@ class Recomputer:
             body_keys[feature["name"]] = key
             return []
 
-        target_name = self._target_body(feature, result)
-        target = result.builds[target_name]
-        full_key = _digest(key, body_keys[target_name], mode)
+        all_lost: list[str] = []
+        changed = 0
+        for target_name in targets:
+            target = result.builds[target_name]
+            full_key = _digest(key, body_keys[target_name], mode)
 
-        def combine() -> tuple[Shape, dict[str, int], list[str]]:
-            tool, tool_roles = self._cached(key, build_tool)
-            combined = target.shape.fuse(tool) if mode == "join" else target.shape.cut(tool)
-            if mode == "cut" and abs(combined.volume - target.shape.volume) < 1e-9:
-                raise RoboCadError("E_INVALID_PARAM", "cut does not intersect the body")
-            carried, lost = propagate_roles(target, combined)
-            tool_build = BodyBuild("tool", tool, {f"{fid}:{r}": i for r, i in tool_roles.items()})
-            added, _ = propagate_roles(tool_build, combined)
-            return combined, {**carried, **added}, lost
+            def combine(target: BodyBuild = target) -> tuple[Shape, dict[str, int], list[str]] | None:
+                tool, tool_roles = self._cached(key, build_tool)
+                combined = target.shape.fuse(tool) if mode == "join" else target.shape.cut(tool)
+                if mode == "cut" and abs(combined.volume - target.shape.volume) < 1e-9:
+                    return None
+                carried, lost = propagate_roles(target, combined)
+                tool_build = BodyBuild("tool", tool, {f"{fid}:{r}": i for r, i in tool_roles.items()})
+                added, _ = propagate_roles(tool_build, combined)
+                return combined, {**carried, **added}, lost
 
-        shape, roles, lost = self._cached(full_key, combine)
-        result.builds[target_name] = BodyBuild(target_name, shape, roles, full_key)
-        body_keys[target_name] = full_key
-        return list(lost)
+            outcome = self._cached(full_key, combine)
+            if outcome is None:
+                continue
+            shape, roles, lost = outcome
+            result.builds[target_name] = BodyBuild(target_name, shape, roles, full_key)
+            body_keys[target_name] = full_key
+            all_lost += list(lost)
+            changed += 1
+        if mode == "cut" and changed == 0:
+            raise RoboCadError("E_INVALID_PARAM", "cut does not intersect the body" if len(targets) == 1 else "cut does not intersect any target body")
+        return all_lost
 
     def _build_hole(
         self,

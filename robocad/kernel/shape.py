@@ -14,8 +14,11 @@ from typing import Any
 import numpy as np
 from build123d import (
     Align,
+    Axis,
+    CenterOf,
     Compound,
     Cylinder,
+    Edge,
     Face,
     GeomType,
     Location,
@@ -111,14 +114,23 @@ class Frame:
 class Loop:
     """A closed sketch loop in sketch-plane coordinates."""
 
-    kind: str  # "poly" | "circle"
+    kind: str  # "poly" | "circle" | "slot" | "rrect"
     points: tuple[tuple[float, float], ...] = ()
     center: tuple[float, float] = (0.0, 0.0)
     radius: float = 0.0
+    size: tuple[float, float] = (0.0, 0.0)  # slot: (длина между центрами, ширина); rrect: (w, h)
+    angle: float = 0.0  # поворот slot вокруг центра, градусы
 
     def area(self) -> float:
         if self.kind == "circle":
             return math.pi * self.radius**2
+        if self.kind == "slot":
+            length, width = self.size
+            return length * width + math.pi * (width / 2) ** 2
+        if self.kind == "rrect":
+            w, h = self.size
+            r = self.radius
+            return w * h - (4 - math.pi) * r * r
         pts = self.points
         total = 0.0
         for i, (x1, y1) in enumerate(pts):
@@ -131,12 +143,27 @@ class Loop:
             cx, cy = self.center
             r = self.radius
             return (cx - r, cy - r, cx + r, cy + r)
+        if self.kind in ("slot", "rrect"):
+            cx, cy = self.center
+            if self.kind == "rrect":
+                return (cx, cy, cx + self.size[0], cy + self.size[1])
+            length, width = self.size
+            a = math.radians(self.angle)
+            hx = abs(math.cos(a)) * length / 2 + width / 2
+            hy = abs(math.sin(a)) * length / 2 + width / 2
+            return (cx - hx, cy - hy, cx + hx, cy + hy)
         xs = [p[0] for p in self.points]
         ys = [p[1] for p in self.points]
         return (min(xs), min(ys), max(xs), max(ys))
 
     def edge_count(self) -> int:
-        return 1 if self.kind == "circle" else len(self.points)
+        if self.kind == "circle":
+            return 1
+        if self.kind == "slot":
+            return 4
+        if self.kind == "rrect":
+            return 8
+        return len(self.points)
 
 
 @dataclass(frozen=True)
@@ -150,6 +177,18 @@ class FaceInfo:
     axis: Vec3 | None  # cylinders: axis direction
     radius: float | None
     area: float
+
+
+@dataclass(frozen=True)
+class EdgeInfo:
+    """Описание ребра; `index` действителен для одной сборки."""
+
+    index: int
+    kind: str  # "line" | "circle" | "other"
+    mid: Vec3
+    length: float
+    direction: Vec3 | None
+    radius: float | None
 
 
 @dataclass
@@ -235,8 +274,123 @@ class Shape:
             result = result + extra
         return Shape(result)
 
+    @staticmethod
+    def step_solids(path: str) -> list[Shape]:
+        """Все твёрдые тела STEP, от большего объёма к меньшему."""
+        from build123d import import_step
+
+        solids = list(import_step(str(path)).solids())
+        if not solids:
+            raise ValueError("в STEP нет твёрдых тел")
+        return [Shape(x) for x in sorted(solids, key=lambda x: -x.volume)]
+
+    @staticmethod
+    def from_step(path: str) -> Shape:
+        """Точная геометрия из STEP (миллиметры). Несколько тел в файле складываются в один составной объект."""
+        from build123d import import_step
+
+        obj = import_step(str(path))
+        solids = list(obj.solids())
+        if not solids:
+            raise ValueError("в STEP нет твёрдых тел")
+        return Shape(solids[0] if len(solids) == 1 else Compound(solids))
+
     def fuse(self, other: Shape) -> Shape:
         return Shape(self._native + other._native)
+
+    def extrude_face(self, face_index: int, distance: float) -> Shape:
+        """Призма из плоской грани тела вдоль её внешней нормали (отрицательное расстояние — внутрь)."""
+        self.faces()
+        face = self._native_faces[face_index]  # type: ignore[index]
+        normal = face.normal_at()
+        return Shape(Solid.extrude(face, Vector(normal.X * distance, normal.Y * distance, normal.Z * distance)))
+
+    def diagonal(self) -> float:
+        lo, hi = self.bbox()
+        return float(math.dist(lo, hi))
+
+    def common(self, other: Shape) -> Shape:
+        return Shape(self._native & other._native)
+
+    # ---- рёбра ------------------------------------------------------------
+    def edges(self) -> list[EdgeInfo]:
+        cached = getattr(self, "_edges", None)
+        if cached is None:
+            native = list(self._native.edges())
+            infos: list[EdgeInfo] = []
+            for i, e in enumerate(native):
+                mid = _vec(e.position_at(0.5))
+                direction = None
+                radius = None
+                kind = "other"
+                if e.geom_type == GeomType.LINE:
+                    kind = "line"
+                    a, b = _vec(e.position_at(0)), _vec(e.position_at(1))
+                    direction = _norm((b[0] - a[0], b[1] - a[1], b[2] - a[2]))
+                elif e.geom_type == GeomType.CIRCLE:
+                    kind = "circle"
+                    radius = float(e.radius)
+                infos.append(EdgeInfo(i, kind, mid, float(e.length), direction, radius))
+            object.__setattr__(self, "_edges", infos)
+            object.__setattr__(self, "_native_edges", native)
+            cached = infos
+        return cached
+
+    def face_edge_indices(self, face_index: int) -> list[int]:
+        self.faces()
+        self.edges()
+        face = self._native_faces[face_index]  # type: ignore[index]
+        found: list[int] = []
+        for fe in face.edges():
+            for i, e in enumerate(self._native_edges):  # type: ignore[attr-defined]
+                if e.is_same(fe):
+                    found.append(i)
+                    break
+        return found
+
+    def fillet(self, radius: float, edge_indices: list[int]) -> Shape:
+        self.edges()
+        picked = [self._native_edges[i] for i in edge_indices]  # type: ignore[attr-defined]
+        return Shape(self._native.fillet(radius, picked))
+
+    def chamfer(self, length: float, edge_indices: list[int]) -> Shape:
+        self.edges()
+        picked = [self._native_edges[i] for i in edge_indices]  # type: ignore[attr-defined]
+        return Shape(self._native.chamfer(length, None, picked))
+
+    def shell(self, face_indices: list[int], thickness: float) -> Shape:
+        """Полая деталь: убрать выбранные грани и «нарастить» стенку внутрь."""
+        self.faces()
+        openings = [self._native_faces[i] for i in face_indices]  # type: ignore[index]
+        return Shape(self._native.offset_3d(openings, -abs(thickness)))
+
+    # ---- преобразования -------------------------------------------------------
+    def translated(self, v: Vec3) -> Shape:
+        return Shape(self._native.moved(Location((v[0], v[1], v[2]))))
+
+    def rotated(self, origin: Vec3, direction: Vec3, angle_deg: float) -> Shape:
+        axis = Axis(origin=origin, direction=direction)
+        return Shape(self._native.rotate(axis, angle_deg))
+
+    def mirrored(self, origin: Vec3, normal: Vec3) -> Shape:
+        return Shape(self._native.mirror(Plane(origin=origin, z_dir=normal)))
+
+    # ---- массо-инерционные свойства ----------------------------------------
+    def mass_props(self) -> tuple[float, Vec3, list[list[float]]]:
+        """(объём мм3, центр масс, матрица инерции при плотности 1 относительно центра масс, мм5)."""
+        com = _vec(self._native.center(CenterOf.MASS))
+        mat = self._native.matrix_of_inertia
+        return float(self._native.volume), com, [[float(c) for c in row] for row in mat]
+
+    @staticmethod
+    def revolve(loops: list[Loop], frame: Frame, axis_origin: Vec3, axis_dir: Vec3, angle: float) -> Shape:
+        faces = [_face_from_group(group, frame) for group in _group_loops(loops)]
+        axis = Axis(origin=axis_origin, direction=axis_dir)
+        solids = [Solid.revolve(face, angle, axis) for face in faces]
+        result = solids[0]
+        for extra in solids[1:]:
+            result = result + extra
+        return Shape(result)
 
     def cut(self, other: Shape) -> Shape:
         return Shape(self._native - other._native)
@@ -328,6 +482,12 @@ class Shape:
             ascii_format=not binary,
         )
 
+    def triangle_array(self, tolerance: float = 0.05, angular: float = 0.3) -> np.ndarray:
+        """Треугольники тела (T, 3, 3) для сравнения с эталонными сетками."""
+        vertices, triangles = self._native.tessellate(tolerance, angular)
+        coords = np.array([[v.X, v.Y, v.Z] for v in vertices], dtype=float)
+        return coords[np.array(triangles, dtype=int)]
+
     def mesh_stats(self, tolerance: float, angular: float) -> tuple[int, bool]:
         """(triangle count, watertight) of the export tessellation."""
         vertices, triangles = self._native.tessellate(tolerance, angular)
@@ -345,20 +505,69 @@ class Shape:
         return len(triangles), watertight
 
 
+def _poly_contains(points: tuple[tuple[float, float], ...], x: float, y: float) -> bool:
+    inside = False
+    n = len(points)
+    j = n - 1
+    for i in range(n):
+        xi, yi = points[i]
+        xj, yj = points[j]
+        if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / ((yj - yi) or 1e-18) + xi:
+            inside = not inside
+        j = i
+    return inside
+
+
+def _probe(loop: Loop) -> tuple[float, float]:
+    """Точка, заведомо принадлежащая контуру (чуть внутрь от вершины)."""
+    if loop.kind == "poly":
+        cx = sum(p[0] for p in loop.points) / len(loop.points)
+        cy = sum(p[1] for p in loop.points) / len(loop.points)
+        x0, y0 = loop.points[0]
+        return (x0 + (cx - x0) * 1e-3, y0 + (cy - y0) * 1e-3)
+    if loop.kind == "circle":
+        return loop.center
+    x0, y0, x1, y1 = loop.bounds()
+    return ((x0 + x1) / 2, (y0 + y1) / 2)
+
+
+def _loop_contains(outer: Loop, point: tuple[float, float]) -> bool:
+    x, y = point
+    if outer.kind == "poly":
+        return _poly_contains(outer.points, x, y)
+    if outer.kind == "circle":
+        return math.hypot(x - outer.center[0], y - outer.center[1]) < outer.radius
+    x0, y0, x1, y1 = outer.bounds()
+    return x0 <= x <= x1 and y0 <= y <= y1
+
+
 def _group_loops(loops: list[Loop]) -> list[list[Loop]]:
-    """Group loops into [outer, *holes]. A loop is a hole if its bounds sit inside a larger one."""
-    ordered = sorted(loops, key=lambda lp: lp.area(), reverse=True)
-    groups: list[list[Loop]] = []
-    for loop in ordered:
-        lx0, ly0, lx1, ly1 = loop.bounds()
-        for group in groups:
-            ox0, oy0, ox1, oy1 = group[0].bounds()
-            if ox0 <= lx0 and oy0 <= ly0 and lx1 <= ox1 and ly1 <= oy1:
-                group.append(loop)
-                break
-        else:
-            groups.append([loop])
-    return groups
+    """Группы [внешний, *отверстия]: вложенность по чётности (остров в окне снова становится телом)."""
+    n = len(loops)
+    areas = [lp.area() for lp in loops]
+    probes = [_probe(lp) for lp in loops]
+    inside = [[False] * n for _ in range(n)]  # inside[i][j]: контур i содержит контур j
+    for i in range(n):
+        for j in range(n):
+            if i != j and areas[i] > areas[j] and _loop_contains(loops[i], probes[j]):
+                inside[i][j] = True
+    depth = [sum(inside[i][j] for i in range(n)) for j in range(n)]
+    groups: dict[int, list[Loop]] = {j: [loops[j]] for j in range(n) if depth[j] % 2 == 0}
+    for j in range(n):
+        if depth[j] % 2 == 1:
+            owners = [i for i in range(n) if inside[i][j] and depth[i] % 2 == 0]
+            groups[min(owners, key=lambda i: areas[i])].append(loops[j])
+    return [groups[k] for k in sorted(groups, key=lambda k: -areas[k])]
+
+
+def select_loops(loops: list[Loop], points: list[tuple[float, float]]) -> list[Loop]:
+    """Контуры, в области которых лежит хотя бы одна из точек (как выбор профиля в Fusion). Вложенные окна учитываются."""
+    chosen: list[Loop] = []
+    for group in _group_loops(loops):
+        outer, holes = group[0], group[1:]
+        if any(_loop_contains(outer, pt) and not any(_loop_contains(h, pt) for h in holes) for pt in points):
+            chosen.extend(group)
+    return chosen
 
 
 def _wire(loop: Loop, frame: Frame) -> Wire:
@@ -366,8 +575,63 @@ def _wire(loop: Loop, frame: Frame) -> Wire:
         x, y, z = frame.to_world(*loop.center)
         plane = Plane(origin=(x, y, z), x_dir=frame.x_dir, z_dir=frame.normal)
         return Wire.make_circle(loop.radius, plane)
+    if loop.kind == "slot":
+        return _slot_wire(loop, frame)
+    if loop.kind == "rrect":
+        return _rrect_wire(loop, frame)
     pts = [Vector(*frame.to_world(u, v)) for u, v in loop.points]
     return Wire.make_polygon(pts, close=True)
+
+
+def _arc(frame: Frame, a: tuple[float, float], m: tuple[float, float], b: tuple[float, float]) -> Edge:
+    return Edge.make_three_point_arc(
+        Vector(*frame.to_world(*a)), Vector(*frame.to_world(*m)), Vector(*frame.to_world(*b))
+    )
+
+
+def _line(frame: Frame, a: tuple[float, float], b: tuple[float, float]) -> Edge:
+    return Edge.make_line(Vector(*frame.to_world(*a)), Vector(*frame.to_world(*b)))
+
+
+def _slot_wire(loop: Loop, frame: Frame) -> Wire:
+    """Паз (обонг): две дуги и две прямые; центры дуг на расстоянии length."""
+    length, width = loop.size
+    r = width / 2.0
+    cx, cy = loop.center
+    ang = math.radians(loop.angle)
+    ux, uy = math.cos(ang), math.sin(ang)  # вдоль паза
+    vx, vy = -uy, ux  # поперёк
+
+    def pt(a: float, b: float) -> tuple[float, float]:
+        return (cx + ux * a + vx * b, cy + uy * a + vy * b)
+
+    h = length / 2.0
+    edges = [
+        _line(frame, pt(-h, -r), pt(h, -r)),
+        _arc(frame, pt(h, -r), pt(h + r, 0), pt(h, r)),
+        _line(frame, pt(h, r), pt(-h, r)),
+        _arc(frame, pt(-h, r), pt(-h - r, 0), pt(-h, -r)),
+    ]
+    return Wire(edges)
+
+
+def _rrect_wire(loop: Loop, frame: Frame) -> Wire:
+    """Прямоугольник со скруглёнными углами: origin — левый нижний угол."""
+    x0, y0 = loop.center
+    w, h = loop.size
+    r = min(loop.radius, w / 2.0 - 1e-6, h / 2.0 - 1e-6)
+    k = r * (1 - math.sqrt(0.5))
+    edges = [
+        _line(frame, (x0 + r, y0), (x0 + w - r, y0)),
+        _arc(frame, (x0 + w - r, y0), (x0 + w - k, y0 + k), (x0 + w, y0 + r)),
+        _line(frame, (x0 + w, y0 + r), (x0 + w, y0 + h - r)),
+        _arc(frame, (x0 + w, y0 + h - r), (x0 + w - k, y0 + h - k), (x0 + w - r, y0 + h)),
+        _line(frame, (x0 + w - r, y0 + h), (x0 + r, y0 + h)),
+        _arc(frame, (x0 + r, y0 + h), (x0 + k, y0 + h - k), (x0, y0 + h - r)),
+        _line(frame, (x0, y0 + h - r), (x0, y0 + r)),
+        _arc(frame, (x0, y0 + r), (x0 + k, y0 + k), (x0 + r, y0)),
+    ]
+    return Wire(edges)
 
 
 def _face_from_group(group: list[Loop], frame: Frame) -> Face:

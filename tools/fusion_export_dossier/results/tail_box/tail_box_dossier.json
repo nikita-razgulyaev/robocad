@@ -1,0 +1,8973 @@
+{
+ "design": "tail box",
+ "units": "mm",
+ "design_type": "1",
+ "fusion_version": "2705.1.30",
+ "user_parameters": [],
+ "model_parameters": [
+  {
+   "name": "d10",
+   "expression": "7.5 mm",
+   "value_mm": 7.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d11",
+   "expression": "5.5 mm",
+   "value_mm": 5.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d12",
+   "expression": "2.5 mm",
+   "value_mm": 2.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d13",
+   "expression": "3.5 mm",
+   "value_mm": 3.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d14",
+   "expression": "3 mm",
+   "value_mm": 3.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d15",
+   "expression": "5 mm",
+   "value_mm": 5.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d16",
+   "expression": "17 mm",
+   "value_mm": 17.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d38",
+   "expression": "3 mm",
+   "value_mm": 3.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d17",
+   "expression": "-36.6 mm",
+   "value_mm": -36.6,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d18",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d19",
+   "expression": "-4.7 mm",
+   "value_mm": -4.7,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d20",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d21",
+   "expression": "23.1 mm",
+   "value_mm": 23.1,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d22",
+   "expression": "-4.7 mm",
+   "value_mm": -4.7,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d23",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d24",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d25",
+   "expression": "-1 mm",
+   "value_mm": -1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d26",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d27",
+   "expression": "-0.1 mm",
+   "value_mm": -0.1,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d28",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d29",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d30",
+   "expression": "17 mm",
+   "value_mm": 17.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d31",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d32",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d33",
+   "expression": "-1 mm",
+   "value_mm": -1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d34",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d35",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d36",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d37",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d39",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d40",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d41",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d42",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d43",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d44",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d45",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d46",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d47",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d48",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d49",
+   "expression": "-1 mm",
+   "value_mm": -1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d50",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d51",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d52",
+   "expression": "-2.5 mm",
+   "value_mm": -2.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d53",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d54",
+   "expression": "0.20 mm",
+   "value_mm": 0.2,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d55",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d56",
+   "expression": "0.2 mm",
+   "value_mm": 0.2,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d57",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d58",
+   "expression": "3.5 mm",
+   "value_mm": 3.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d59",
+   "expression": "2.5 mm",
+   "value_mm": 2.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d60",
+   "expression": "1.6 mm",
+   "value_mm": 1.6,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d61",
+   "expression": "3.5 mm",
+   "value_mm": 3.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d62",
+   "expression": "2.5 mm",
+   "value_mm": 2.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d63",
+   "expression": "1.6 mm",
+   "value_mm": 1.6,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d64",
+   "expression": "4.5 mm",
+   "value_mm": 4.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d65",
+   "expression": "4.5 mm",
+   "value_mm": 4.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d96",
+   "expression": "5 mm",
+   "value_mm": 5.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d66",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d67",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d68",
+   "expression": "-1 mm",
+   "value_mm": -1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d69",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d70",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d71",
+   "expression": "-3.5 mm",
+   "value_mm": -3.5,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d72",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d73",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d74",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d75",
+   "expression": "-16.80 mm",
+   "value_mm": -16.8,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d76",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d77",
+   "expression": "-1.00 mm",
+   "value_mm": -1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d78",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d79",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d80",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d81",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d82",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d83",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d84",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d85",
+   "expression": "17 mm",
+   "value_mm": 17.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d86",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d87",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d88",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d89",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d90",
+   "expression": "-0.2 mm",
+   "value_mm": -0.2,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d91",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d92",
+   "expression": "-0.2 mm",
+   "value_mm": -0.2,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d93",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d94",
+   "expression": "-0.2 mm",
+   "value_mm": -0.2,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d95",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d97",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d98",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d99",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d100",
+   "expression": "-19.20 mm",
+   "value_mm": -19.2,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d101",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d102",
+   "expression": "0.20 mm",
+   "value_mm": 0.2,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d103",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d104",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d105",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d106",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d107",
+   "expression": "0.20 mm",
+   "value_mm": 0.2,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d108",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d109",
+   "expression": "-0.2 mm",
+   "value_mm": -0.2,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d110",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d111",
+   "expression": "-1 mm",
+   "value_mm": -1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d112",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d113",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d114",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d115",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d116",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d117",
+   "expression": "-1 mm",
+   "value_mm": -1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d118",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d120",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d121",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d122",
+   "expression": "10.6 mm",
+   "value_mm": 10.6,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d124",
+   "expression": "5 mm",
+   "value_mm": 5.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d126",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d127",
+   "expression": "-5.00 mm",
+   "value_mm": -5.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d128",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d129",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d130",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d131",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d132",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d133",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d134",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d135",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d136",
+   "expression": "1 mm",
+   "value_mm": 1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d137",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d138",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d139",
+   "expression": "-1 mm",
+   "value_mm": -1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d140",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  },
+  {
+   "name": "d141",
+   "expression": "0.00 mm",
+   "value_mm": 0.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d142",
+   "expression": "-1 mm",
+   "value_mm": -1.0,
+   "unit": "mm",
+   "comment": ""
+  },
+  {
+   "name": "d143",
+   "expression": "0.0 deg",
+   "value_mm": 0.0,
+   "unit": "deg",
+   "comment": ""
+  }
+ ],
+ "components": [
+  {
+   "name": "tail box",
+   "bodies": 2,
+   "sketches": 8,
+   "features": 45,
+   "occurrences": 0
+  }
+ ],
+ "joints": [],
+ "bodies": [
+  {
+   "name": "body",
+   "component": "tail box",
+   "is_solid": true,
+   "faces": 54,
+   "edges": 148,
+   "volume_mm3": 2755.389,
+   "area_mm2": 3286.261,
+   "mass_g_at_material": 21.63,
+   "center_of_mass_mm": [
+    -17.1427,
+    4.3554,
+    -20.548
+   ],
+   "bbox_mm": [
+    [
+     -31.4,
+     -1.0,
+     -36.3
+    ],
+    [
+     0.0,
+     13.3,
+     0.0
+    ]
+   ],
+   "material": "Steel",
+   "appearance": "Steel - Satin"
+  },
+  {
+   "name": "head",
+   "component": "tail box",
+   "is_solid": true,
+   "faces": 81,
+   "edges": 206,
+   "volume_mm3": 1657.855,
+   "area_mm2": 3676.914,
+   "mass_g_at_material": 13.014,
+   "center_of_mass_mm": [
+    -20.9345,
+    9.3862,
+    -22.7092
+   ],
+   "bbox_mm": [
+    [
+     -37.6,
+     -1.0,
+     -42.0
+    ],
+    [
+     0.0,
+     14.3,
+     0.0
+    ]
+   ],
+   "material": "Steel",
+   "appearance": "Steel - Satin"
+  }
+ ],
+ "sketches": [
+  {
+   "name": "front side",
+   "plane": "XY",
+   "is_visible": false,
+   "fully_constrained": false,
+   "dimensions": [
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "7.5 mm",
+     "name": "d10"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "5.5 mm",
+     "name": "d11"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "2.5 mm",
+     "name": "d12"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "3.5 mm",
+     "name": "d13"
+    },
+    {
+     "type": "SketchLinearDimension",
+     "expression": "3 mm",
+     "name": "d14"
+    },
+    {
+     "type": "SketchLinearDimension",
+     "expression": "5 mm",
+     "name": "d15"
+    },
+    {
+     "type": "SketchLinearDimension",
+     "expression": "17 mm",
+     "name": "d16"
+    },
+    {
+     "type": "SketchLinearDimension",
+     "expression": "3 mm",
+     "name": "d38"
+    }
+   ],
+   "curves": {
+    "lines": 32,
+    "circles": 4,
+    "arcs": 0,
+    "ellipses": 0,
+    "splines": 0
+   },
+   "profiles": [
+    {
+     "loops": 2,
+     "area_mm2": 20.4204,
+     "bbox_mm": [
+      [
+       -20.05,
+       1.9,
+       0.0
+      ],
+      [
+       -12.55,
+       9.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 14.1372,
+     "bbox_mm": [
+      [
+       -19.05,
+       2.9,
+       0.0
+      ],
+      [
+       -13.55,
+       8.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 4.9087,
+     "bbox_mm": [
+      [
+       -17.55,
+       4.4,
+       0.0
+      ],
+      [
+       -15.05,
+       6.9,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 4.7124,
+     "bbox_mm": [
+      [
+       -18.05,
+       3.9,
+       0.0
+      ],
+      [
+       -14.55,
+       7.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 93.48,
+     "bbox_mm": [
+      [
+       -11.6,
+       0.0,
+       0.0
+      ],
+      [
+       -4.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 103.4213,
+     "bbox_mm": [
+      [
+       -23.6,
+       0.0,
+       0.0
+      ],
+      [
+       -11.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 31.6,
+     "bbox_mm": [
+      [
+       -32.6,
+       12.3,
+       0.0
+      ],
+      [
+       -1.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 61.5,
+     "bbox_mm": [
+      [
+       -28.6,
+       0.0,
+       0.0
+      ],
+      [
+       -23.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 36.9,
+     "bbox_mm": [
+      [
+       -31.6,
+       0.0,
+       0.0
+      ],
+      [
+       -28.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 30.6,
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       0.0
+      ],
+      [
+       -1.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 12.3,
+     "bbox_mm": [
+      [
+       -32.6,
+       0.0,
+       0.0
+      ],
+      [
+       -31.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       0.0
+      ],
+      [
+       -31.6,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 36.9,
+     "bbox_mm": [
+      [
+       -4.0,
+       0.0,
+       0.0
+      ],
+      [
+       -1.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       12.3,
+       0.0
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       -1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 12.3,
+     "bbox_mm": [
+      [
+       -1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "geometry": [
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -31.6,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -31.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -31.6,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -31.6,
+      12.3,
+      0.0
+     ],
+     "b": [
+      -1.0,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      12.3,
+      0.0
+     ],
+     "b": [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -32.6,
+      13.3,
+      0.0
+     ],
+     "b": [
+      0.0,
+      13.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      13.3,
+      0.0
+     ],
+     "b": [
+      0.0,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      12.3,
+      0.0
+     ],
+     "b": [
+      -32.6,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -32.6,
+      12.3,
+      0.0
+     ],
+     "b": [
+      -32.6,
+      13.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      12.3,
+      0.0
+     ],
+     "b": [
+      0.0,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      12.3,
+      0.0
+     ],
+     "b": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -1.0,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "b": [
+      -32.6,
+      -1.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -32.6,
+      -1.0,
+      0.0
+     ],
+     "b": [
+      -32.6,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -32.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "b": [
+      0.0,
+      -1.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -31.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -32.6,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -32.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -32.6,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -32.6,
+      12.3,
+      0.0
+     ],
+     "b": [
+      -31.6,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -31.6,
+      12.3,
+      0.0
+     ],
+     "b": [
+      -31.6,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -31.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -28.6,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -28.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -28.6,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -28.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -28.6,
+      0.1849,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -28.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -23.6,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -23.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -23.6,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -28.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -11.6,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -11.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -11.6,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -4.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -4.0,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -4.0,
+      12.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -1.0,
+      -1.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -31.6,
+      0.0,
+      0.0
+     ],
+     "b": [
+      -31.6,
+      -1.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      12.3,
+      0.0
+     ],
+     "b": [
+      -1.0,
+      13.3,
+      0.0
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -16.3,
+      5.65,
+      0.0
+     ],
+     "d": 7.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -16.3,
+      5.65,
+      0.0
+     ],
+     "d": 5.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -16.3,
+      5.65,
+      0.0
+     ],
+     "d": 2.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -16.3,
+      5.65,
+      0.0
+     ],
+     "d": 3.5
+    }
+   ],
+   "constraints": 38
+  },
+  {
+   "name": "top side",
+   "plane": "XZ",
+   "is_visible": false,
+   "fully_constrained": false,
+   "dimensions": [
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "3.5 mm",
+     "name": "d58"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "2.5 mm",
+     "name": "d59"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "1.6 mm",
+     "name": "d60"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "3.5 mm",
+     "name": "d61"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "2.5 mm",
+     "name": "d62"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "1.6 mm",
+     "name": "d63"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "4.5 mm",
+     "name": "d64"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "4.5 mm",
+     "name": "d65"
+    },
+    {
+     "type": "SketchLinearDimension",
+     "expression": "5 mm",
+     "name": "d96"
+    }
+   ],
+   "curves": {
+    "lines": 12,
+    "circles": 8,
+    "arcs": 0,
+    "ellipses": 0,
+    "splines": 0
+   },
+   "profiles": [
+    {
+     "loops": 2,
+     "area_mm2": 4.7124,
+     "bbox_mm": [
+      [
+       -19.35,
+       0.6,
+       13.3
+      ],
+      [
+       -15.85,
+       4.1,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 2.8981,
+     "bbox_mm": [
+      [
+       -18.85,
+       1.1,
+       13.3
+      ],
+      [
+       -16.35,
+       3.6,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 2.0106,
+     "bbox_mm": [
+      [
+       -18.4,
+       1.55,
+       13.3
+      ],
+      [
+       -16.8,
+       3.15,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 6.2832,
+     "bbox_mm": [
+      [
+       -19.85,
+       0.1,
+       13.3
+      ],
+      [
+       -15.35,
+       4.6,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 33.4457,
+     "bbox_mm": [
+      [
+       -22.85,
+       0.0,
+       13.3
+      ],
+      [
+       -12.35,
+       4.7,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 4.7124,
+     "bbox_mm": [
+      [
+       -21.85,
+       28.9,
+       13.3
+      ],
+      [
+       -18.35,
+       32.4,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 2.8981,
+     "bbox_mm": [
+      [
+       -21.35,
+       29.4,
+       13.3
+      ],
+      [
+       -18.85,
+       31.9,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 2.0106,
+     "bbox_mm": [
+      [
+       -20.9,
+       29.85,
+       13.3
+      ],
+      [
+       -19.3,
+       31.45,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 6.2832,
+     "bbox_mm": [
+      [
+       -22.35,
+       28.4,
+       13.3
+      ],
+      [
+       -17.85,
+       32.9,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 2,
+     "area_mm2": 43.9457,
+     "bbox_mm": [
+      [
+       -25.35,
+       27.8,
+       13.3
+      ],
+      [
+       -14.85,
+       33.5,
+       13.3
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 15.0,
+     "bbox_mm": [
+      [
+       -4.0,
+       33.5,
+       13.3
+      ],
+      [
+       -1.0,
+       38.5,
+       13.3
+      ]
+     ]
+    }
+   ],
+   "geometry": [
+    {
+     "t": "line",
+     "a": [
+      -14.85,
+      27.8,
+      13.3
+     ],
+     "b": [
+      -25.35,
+      27.8,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -25.35,
+      27.8,
+      13.3
+     ],
+     "b": [
+      -25.35,
+      33.5,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -25.35,
+      33.5,
+      13.3
+     ],
+     "b": [
+      -14.85,
+      33.5,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -14.85,
+      33.5,
+      13.3
+     ],
+     "b": [
+      -14.85,
+      27.8,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -12.35,
+      4.7,
+      13.3
+     ],
+     "b": [
+      -22.85,
+      4.7,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -22.85,
+      4.7,
+      13.3
+     ],
+     "b": [
+      -22.85,
+      0.0,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -22.85,
+      0.0,
+      13.3
+     ],
+     "b": [
+      -12.35,
+      0.0,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -12.35,
+      0.0,
+      13.3
+     ],
+     "b": [
+      -12.35,
+      4.7,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      33.5,
+      13.3
+     ],
+     "b": [
+      -4.0,
+      33.5,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -4.0,
+      33.5,
+      13.3
+     ],
+     "b": [
+      -4.0,
+      38.5,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -4.0,
+      38.5,
+      13.3
+     ],
+     "b": [
+      -1.0,
+      38.5,
+      13.3
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -1.0,
+      38.5,
+      13.3
+     ],
+     "b": [
+      -1.0,
+      33.5,
+      13.3
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      -17.6,
+      2.35,
+      13.3
+     ],
+     "d": 3.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -17.6,
+      2.35,
+      13.3
+     ],
+     "d": 2.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -17.6,
+      2.35,
+      13.3
+     ],
+     "d": 1.6
+    },
+    {
+     "t": "circle",
+     "c": [
+      -20.1,
+      30.65,
+      13.3
+     ],
+     "d": 3.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -20.1,
+      30.65,
+      13.3
+     ],
+     "d": 2.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -20.1,
+      30.65,
+      13.3
+     ],
+     "d": 1.6
+    },
+    {
+     "t": "circle",
+     "c": [
+      -20.1,
+      30.65,
+      13.3
+     ],
+     "d": 4.5
+    },
+    {
+     "t": "circle",
+     "c": [
+      -17.6,
+      2.35,
+      13.3
+     ],
+     "d": 4.5
+    }
+   ],
+   "constraints": 18
+  },
+  {
+   "name": "Sketch4",
+   "plane": "YZ",
+   "is_visible": false,
+   "fully_constrained": false,
+   "dimensions": [
+    {
+     "type": "SketchLinearDimension",
+     "expression": "10.6 mm",
+     "name": "d122"
+    },
+    {
+     "type": "SketchDiameterDimension",
+     "expression": "5 mm",
+     "name": "d124"
+    }
+   ],
+   "curves": {
+    "lines": 2,
+    "circles": 1,
+    "arcs": 0,
+    "ellipses": 0,
+    "splines": 0
+   },
+   "profiles": [
+    {
+     "loops": 1,
+     "area_mm2": 19.635,
+     "bbox_mm": [
+      [
+       8.1,
+       3.65,
+       0.0
+      ],
+      [
+       13.1,
+       8.65,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "geometry": [
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "b": [
+      0.0,
+      13.3,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      0.0,
+      6.15,
+      0.0
+     ],
+     "b": [
+      10.6,
+      6.15,
+      0.0
+     ]
+    },
+    {
+     "t": "circle",
+     "c": [
+      10.6,
+      6.15,
+      0.0
+     ],
+     "d": 5.0
+    }
+   ],
+   "constraints": 3
+  },
+  {
+   "name": "Sketch5",
+   "plane": "XZ",
+   "is_visible": false,
+   "fully_constrained": false,
+   "dimensions": [],
+   "curves": {
+    "lines": 18,
+    "circles": 0,
+    "arcs": 0,
+    "ellipses": 0,
+    "splines": 0
+   },
+   "profiles": [
+    {
+     "loops": 1,
+     "area_mm2": 140.1855,
+     "bbox_mm": [
+      [
+       -29.2509,
+       8.5531,
+       0.0
+      ],
+      [
+       -13.1446,
+       26.2336,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 24.7791,
+     "bbox_mm": [
+      [
+       -9.7298,
+       19.7034,
+       0.0
+      ],
+      [
+       -3.2987,
+       27.439,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 27.2702,
+     "bbox_mm": [
+      [
+       -10.0715,
+       23.3154,
+       0.0
+      ],
+      [
+       -3.5001,
+       31.6151,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 38.6102,
+     "bbox_mm": [
+      [
+       -10.0,
+       6.8408,
+       0.0
+      ],
+      [
+       -2.3989,
+       17.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 137.9403,
+     "bbox_mm": [
+      [
+       -27.523,
+       6.3408,
+       0.0
+      ],
+      [
+       -12.0229,
+       24.1394,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 36.6536,
+     "bbox_mm": [
+      [
+       -9.965,
+       2.3667,
+       0.0
+      ],
+      [
+       -2.2534,
+       11.9601,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "geometry": [
+    {
+     "t": "line",
+     "a": [
+      -29.0022,
+      26.2336,
+      0.0
+     ],
+     "b": [
+      -13.1446,
+      26.2336,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -13.1446,
+      26.2336,
+      0.0
+     ],
+     "b": [
+      -29.2509,
+      8.5531,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -29.2509,
+      8.5531,
+      0.0
+     ],
+     "b": [
+      -29.0022,
+      26.2336,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -12.0229,
+      24.1394,
+      0.0
+     ],
+     "b": [
+      -12.0229,
+      6.3408,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -12.0229,
+      6.3408,
+      0.0
+     ],
+     "b": [
+      -27.523,
+      6.3408,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -27.523,
+      6.3408,
+      0.0
+     ],
+     "b": [
+      -12.0229,
+      24.1394,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -10.0715,
+      31.6151,
+      0.0
+     ],
+     "b": [
+      -3.5001,
+      31.6151,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -3.5001,
+      31.6151,
+      0.0
+     ],
+     "b": [
+      -10.0715,
+      23.3154,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -10.0715,
+      23.3154,
+      0.0
+     ],
+     "b": [
+      -10.0715,
+      31.6151,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -3.2987,
+      27.439,
+      0.0
+     ],
+     "b": [
+      -9.7298,
+      19.7034,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -9.7298,
+      19.7034,
+      0.0
+     ],
+     "b": [
+      -3.3233,
+      19.7034,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -3.3233,
+      19.7034,
+      0.0
+     ],
+     "b": [
+      -3.2987,
+      27.439,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -10.0,
+      17.0,
+      0.0
+     ],
+     "b": [
+      -2.3989,
+      17.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -2.3989,
+      17.0,
+      0.0
+     ],
+     "b": [
+      -2.3989,
+      6.8408,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -2.3989,
+      6.8408,
+      0.0
+     ],
+     "b": [
+      -10.0,
+      17.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -9.965,
+      11.9601,
+      0.0
+     ],
+     "b": [
+      -2.2534,
+      2.3667,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -2.2534,
+      2.3667,
+      0.0
+     ],
+     "b": [
+      -9.965,
+      2.4539,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -9.965,
+      2.4539,
+      0.0
+     ],
+     "b": [
+      -9.965,
+      11.9601,
+      0.0
+     ]
+    }
+   ],
+   "constraints": 8
+  },
+  {
+   "name": "Sketch6",
+   "plane": "YZ",
+   "is_visible": false,
+   "fully_constrained": false,
+   "dimensions": [],
+   "curves": {
+    "lines": 12,
+    "circles": 0,
+    "arcs": 0,
+    "ellipses": 0,
+    "splines": 0
+   },
+   "profiles": [
+    {
+     "loops": 1,
+     "area_mm2": 80.647,
+     "bbox_mm": [
+      [
+       18.4342,
+       1.0,
+       0.0
+      ],
+      [
+       35.5313,
+       10.434,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 14.8333,
+     "bbox_mm": [
+      [
+       1.8785,
+       1.0384,
+       0.0
+      ],
+      [
+       6.0252,
+       8.1927,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 77.0403,
+     "bbox_mm": [
+      [
+       15.0721,
+       1.7794,
+       0.0
+      ],
+      [
+       31.337,
+       11.2527,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 17.8248,
+     "bbox_mm": [
+      [
+       2.7341,
+       2.8071,
+       0.0
+      ],
+      [
+       7.0,
+       11.164,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "geometry": [
+    {
+     "t": "line",
+     "a": [
+      35.5313,
+      10.434,
+      0.0
+     ],
+     "b": [
+      35.5313,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      35.5313,
+      1.0,
+      0.0
+     ],
+     "b": [
+      18.4342,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      18.4342,
+      1.0,
+      0.0
+     ],
+     "b": [
+      35.5313,
+      10.434,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      31.337,
+      11.2527,
+      0.0
+     ],
+     "b": [
+      15.0721,
+      1.7794,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      15.0721,
+      1.7794,
+      0.0
+     ],
+     "b": [
+      15.0721,
+      11.2527,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      15.0721,
+      11.2527,
+      0.0
+     ],
+     "b": [
+      31.337,
+      11.2527,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      7.0,
+      11.164,
+      0.0
+     ],
+     "b": [
+      7.0,
+      2.8071,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      7.0,
+      2.8071,
+      0.0
+     ],
+     "b": [
+      2.7341,
+      11.164,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      2.7341,
+      11.164,
+      0.0
+     ],
+     "b": [
+      7.0,
+      11.164,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      1.8785,
+      8.1927,
+      0.0
+     ],
+     "b": [
+      1.8785,
+      1.0384,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      1.8785,
+      1.0384,
+      0.0
+     ],
+     "b": [
+      6.0252,
+      1.0384,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      6.0252,
+      1.0384,
+      0.0
+     ],
+     "b": [
+      1.8785,
+      8.1927,
+      0.0
+     ]
+    }
+   ],
+   "constraints": 8
+  },
+  {
+   "name": "Sketch7",
+   "plane": "XY",
+   "is_visible": false,
+   "fully_constrained": false,
+   "dimensions": [],
+   "curves": {
+    "lines": 12,
+    "circles": 0,
+    "arcs": 0,
+    "ellipses": 0,
+    "splines": 0
+   },
+   "profiles": [
+    {
+     "loops": 1,
+     "area_mm2": 31.52,
+     "bbox_mm": [
+      [
+       -30.4302,
+       2.6647,
+       0.0
+      ],
+      [
+       -23.037,
+       11.1915,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 16.2037,
+     "bbox_mm": [
+      [
+       -10.8751,
+       3.0546,
+       0.0
+      ],
+      [
+       -6.9388,
+       11.2875,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 32.559,
+     "bbox_mm": [
+      [
+       -29.3871,
+       0.8565,
+       0.0
+      ],
+      [
+       -21.9988,
+       9.7398,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 14.9396,
+     "bbox_mm": [
+      [
+       -9.7821,
+       0.8849,
+       0.0
+      ],
+      [
+       -6.0024,
+       8.7902,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "geometry": [
+    {
+     "t": "line",
+     "a": [
+      -23.037,
+      11.1915,
+      0.0
+     ],
+     "b": [
+      -30.4302,
+      11.1915,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -30.4302,
+      11.1915,
+      0.0
+     ],
+     "b": [
+      -30.4302,
+      2.6647,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -30.4302,
+      2.6647,
+      0.0
+     ],
+     "b": [
+      -23.037,
+      11.1915,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -21.9988,
+      9.7398,
+      0.0
+     ],
+     "b": [
+      -29.3871,
+      0.8565,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -29.3871,
+      0.8565,
+      0.0
+     ],
+     "b": [
+      -21.9988,
+      0.9261,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -21.9988,
+      0.9261,
+      0.0
+     ],
+     "b": [
+      -21.9988,
+      9.7398,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -6.9388,
+      11.2875,
+      0.0
+     ],
+     "b": [
+      -10.8751,
+      11.2875,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -10.8751,
+      11.2875,
+      0.0
+     ],
+     "b": [
+      -10.8751,
+      3.0546,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -10.8751,
+      3.0546,
+      0.0
+     ],
+     "b": [
+      -6.9388,
+      11.2875,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -6.0024,
+      8.7902,
+      0.0
+     ],
+     "b": [
+      -9.7821,
+      0.8849,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -9.7821,
+      0.8849,
+      0.0
+     ],
+     "b": [
+      -6.0024,
+      0.8849,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -6.0024,
+      0.8849,
+      0.0
+     ],
+     "b": [
+      -6.0024,
+      8.7902,
+      0.0
+     ]
+    }
+   ],
+   "constraints": 9
+  },
+  {
+   "name": "Sketch8",
+   "plane": "XY",
+   "is_visible": false,
+   "fully_constrained": false,
+   "dimensions": [],
+   "curves": {
+    "lines": 6,
+    "circles": 0,
+    "arcs": 0,
+    "ellipses": 0,
+    "splines": 0
+   },
+   "profiles": [
+    {
+     "loops": 1,
+     "area_mm2": 23.7432,
+     "bbox_mm": [
+      [
+       -8.4969,
+       1.0,
+       0.0
+      ],
+      [
+       -2.0,
+       8.3091,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 25.3721,
+     "bbox_mm": [
+      [
+       -10.0,
+       2.4444,
+       0.0
+      ],
+      [
+       -3.2839,
+       10.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "geometry": [
+    {
+     "t": "line",
+     "a": [
+      -10.0,
+      10.0,
+      0.0
+     ],
+     "b": [
+      -3.2839,
+      10.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -3.2839,
+      10.0,
+      0.0
+     ],
+     "b": [
+      -10.0,
+      2.4444,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -10.0,
+      2.4444,
+      0.0
+     ],
+     "b": [
+      -10.0,
+      10.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -2.0,
+      8.3091,
+      0.0
+     ],
+     "b": [
+      -8.4969,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -8.4969,
+      1.0,
+      0.0
+     ],
+     "b": [
+      -2.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      -2.0,
+      1.0,
+      0.0
+     ],
+     "b": [
+      -2.0,
+      8.3091,
+      0.0
+     ]
+    }
+   ],
+   "constraints": 5
+  },
+  {
+   "name": "Sketch9",
+   "plane": "YZ",
+   "is_visible": false,
+   "fully_constrained": false,
+   "dimensions": [],
+   "curves": {
+    "lines": 6,
+    "circles": 0,
+    "arcs": 0,
+    "ellipses": 0,
+    "splines": 0
+   },
+   "profiles": [
+    {
+     "loops": 1,
+     "area_mm2": 36.1226,
+     "bbox_mm": [
+      [
+       22.3919,
+       0.7571,
+       0.0
+      ],
+      [
+       30.5578,
+       9.6044,
+       0.0
+      ]
+     ]
+    },
+    {
+     "loops": 1,
+     "area_mm2": 37.8696,
+     "bbox_mm": [
+      [
+       21.2763,
+       2.6446,
+       0.0
+      ],
+      [
+       29.8528,
+       11.4756,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "geometry": [
+    {
+     "t": "line",
+     "a": [
+      21.2763,
+      11.4756,
+      0.0
+     ],
+     "b": [
+      29.8528,
+      11.4756,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      29.8528,
+      11.4756,
+      0.0
+     ],
+     "b": [
+      21.2763,
+      2.6446,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      21.2763,
+      2.6446,
+      0.0
+     ],
+     "b": [
+      21.2763,
+      11.4756,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      30.5578,
+      9.6044,
+      0.0
+     ],
+     "b": [
+      22.3919,
+      0.7571,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      22.3919,
+      0.7571,
+      0.0
+     ],
+     "b": [
+      30.5578,
+      0.7571,
+      0.0
+     ]
+    },
+    {
+     "t": "line",
+     "a": [
+      30.5578,
+      0.7571,
+      0.0
+     ],
+     "b": [
+      30.5578,
+      9.6044,
+      0.0
+     ]
+    }
+   ],
+   "constraints": 4
+  }
+ ],
+ "timeline": [
+  {
+   "index": 0,
+   "name": "front side",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "Sketch",
+   "sketch": "front side"
+  },
+  {
+   "index": 1,
+   "name": "Extrude1",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "3",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       -1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       0.0
+      ],
+      [
+       -31.6,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 12.3,
+     "bbox_mm": [
+      [
+       -32.6,
+       0.0,
+       0.0
+      ],
+      [
+       -31.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 30.6,
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       0.0
+      ],
+      [
+       -1.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-36.6 mm",
+    "mm": -36.6
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 2,
+   "name": "Extrude2",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 103.4213,
+     "bbox_mm": [
+      [
+       -23.6,
+       0.0,
+       0.0
+      ],
+      [
+       -11.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 20.4204,
+     "bbox_mm": [
+      [
+       -20.05,
+       1.9,
+       0.0
+      ],
+      [
+       -12.55,
+       9.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 14.1372,
+     "bbox_mm": [
+      [
+       -19.05,
+       2.9,
+       0.0
+      ],
+      [
+       -13.55,
+       8.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.7124,
+     "bbox_mm": [
+      [
+       -18.05,
+       3.9,
+       0.0
+      ],
+      [
+       -14.55,
+       7.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.9087,
+     "bbox_mm": [
+      [
+       -17.55,
+       4.4,
+       0.0
+      ],
+      [
+       -15.05,
+       6.9,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-4.7 mm",
+    "mm": -4.7
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 3,
+   "name": "Extrude3",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 61.5,
+     "bbox_mm": [
+      [
+       -28.6,
+       0.0,
+       0.0
+      ],
+      [
+       -23.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 103.4213,
+     "bbox_mm": [
+      [
+       -23.6,
+       0.0,
+       0.0
+      ],
+      [
+       -11.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 20.4204,
+     "bbox_mm": [
+      [
+       -20.05,
+       1.9,
+       0.0
+      ],
+      [
+       -12.55,
+       9.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 14.1372,
+     "bbox_mm": [
+      [
+       -19.05,
+       2.9,
+       0.0
+      ],
+      [
+       -13.55,
+       8.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.7124,
+     "bbox_mm": [
+      [
+       -18.05,
+       3.9,
+       0.0
+      ],
+      [
+       -14.55,
+       7.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.9087,
+     "bbox_mm": [
+      [
+       -17.55,
+       4.4,
+       0.0
+      ],
+      [
+       -15.05,
+       6.9,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-4.7 mm",
+    "mm": -4.7
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 4,
+   "name": "Extrude4",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 36.9,
+     "bbox_mm": [
+      [
+       -4.0,
+       0.0,
+       0.0
+      ],
+      [
+       -1.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 61.5,
+     "bbox_mm": [
+      [
+       -28.6,
+       0.0,
+       0.0
+      ],
+      [
+       -23.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 103.4213,
+     "bbox_mm": [
+      [
+       -23.6,
+       0.0,
+       0.0
+      ],
+      [
+       -11.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 93.48,
+     "bbox_mm": [
+      [
+       -11.6,
+       0.0,
+       0.0
+      ],
+      [
+       -4.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 20.4204,
+     "bbox_mm": [
+      [
+       -20.05,
+       1.9,
+       0.0
+      ],
+      [
+       -12.55,
+       9.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 14.1372,
+     "bbox_mm": [
+      [
+       -19.05,
+       2.9,
+       0.0
+      ],
+      [
+       -13.55,
+       8.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.7124,
+     "bbox_mm": [
+      [
+       -18.05,
+       3.9,
+       0.0
+      ],
+      [
+       -14.55,
+       7.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.9087,
+     "bbox_mm": [
+      [
+       -17.55,
+       4.4,
+       0.0
+      ],
+      [
+       -15.05,
+       6.9,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-1 mm",
+    "mm": -1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 5,
+   "name": "Extrude5",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-0.1 mm",
+    "mm": -0.1
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 6,
+   "name": "Extrude6",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": "front side",
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 12.3,
+     "bbox_mm": [
+      [
+       -1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "17 mm",
+    "mm": 17.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 7,
+   "name": "Extrude7",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "3",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 12.3,
+     "bbox_mm": [
+      [
+       -1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 12.3,
+     "bbox_mm": [
+      [
+       -32.6,
+       0.0,
+       0.0
+      ],
+      [
+       -31.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 36.9,
+     "bbox_mm": [
+      [
+       -4.0,
+       0.0,
+       0.0
+      ],
+      [
+       -1.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 36.9,
+     "bbox_mm": [
+      [
+       -31.6,
+       0.0,
+       0.0
+      ],
+      [
+       -28.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 61.5,
+     "bbox_mm": [
+      [
+       -28.6,
+       0.0,
+       0.0
+      ],
+      [
+       -23.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 103.4213,
+     "bbox_mm": [
+      [
+       -23.6,
+       0.0,
+       0.0
+      ],
+      [
+       -11.6,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 93.48,
+     "bbox_mm": [
+      [
+       -11.6,
+       0.0,
+       0.0
+      ],
+      [
+       -4.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 20.4204,
+     "bbox_mm": [
+      [
+       -20.05,
+       1.9,
+       0.0
+      ],
+      [
+       -12.55,
+       9.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 14.1372,
+     "bbox_mm": [
+      [
+       -19.05,
+       2.9,
+       0.0
+      ],
+      [
+       -13.55,
+       8.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.7124,
+     "bbox_mm": [
+      [
+       -18.05,
+       3.9,
+       0.0
+      ],
+      [
+       -14.55,
+       7.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.9087,
+     "bbox_mm": [
+      [
+       -17.55,
+       4.4,
+       0.0
+      ],
+      [
+       -15.05,
+       6.9,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-1 mm",
+    "mm": -1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 8,
+   "name": "Extrude8",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       -1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       0.0
+      ],
+      [
+       -31.6,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 30.6,
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       0.0
+      ],
+      [
+       -1.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 9,
+   "name": "Extrude9",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": "front side",
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 36.9,
+     "bbox_mm": [
+      [
+       -4.0,
+       0.0,
+       0.0
+      ],
+      [
+       -1.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 10,
+   "name": "Extrude10",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       12.3,
+       0.0
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 31.6,
+     "bbox_mm": [
+      [
+       -32.6,
+       12.3,
+       0.0
+      ],
+      [
+       -1.0,
+       13.3,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "ToEntityExtentDefinition"
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 11,
+   "name": "Extrude11",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.7124,
+     "bbox_mm": [
+      [
+       -18.05,
+       3.9,
+       0.0
+      ],
+      [
+       -14.55,
+       7.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.9087,
+     "bbox_mm": [
+      [
+       -17.55,
+       4.4,
+       0.0
+      ],
+      [
+       -15.05,
+       6.9,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 12,
+   "name": "Extrude12",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 4.7124,
+     "bbox_mm": [
+      [
+       -18.05,
+       3.9,
+       0.0
+      ],
+      [
+       -14.55,
+       7.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 20.4204,
+     "bbox_mm": [
+      [
+       -20.05,
+       1.9,
+       0.0
+      ],
+      [
+       -12.55,
+       9.4,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 14.1372,
+     "bbox_mm": [
+      [
+       -19.05,
+       2.9,
+       0.0
+      ],
+      [
+       -13.55,
+       8.4,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-1 mm",
+    "mm": -1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 13,
+   "name": "Extrude13",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": "front side",
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 20.4204,
+     "bbox_mm": [
+      [
+       -20.05,
+       1.9,
+       0.0
+      ],
+      [
+       -12.55,
+       9.4,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-2.5 mm",
+    "mm": -2.5
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 14,
+   "name": "Extrude14",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "BRepFace",
+     "area_mm2": 709.1034,
+     "body": "head",
+     "plane": {
+      "origin": [
+       -32.6,
+       12.3,
+       -37.5
+      ],
+      "normal": [
+       0.0,
+       -1.0,
+       0.0
+      ]
+     },
+     "bbox_mm": [
+      [
+       -31.6,
+       12.3,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "0.20 mm",
+    "mm": 0.2
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body",
+    "head"
+   ]
+  },
+  {
+   "index": 15,
+   "name": "Extrude15",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "BRepFace",
+     "area_mm2": 262.2365,
+     "body": "head",
+     "plane": {
+      "origin": [
+       -16.3,
+       6.15,
+       -36.5
+      ],
+      "normal": [
+       0.0,
+       0.0,
+       -1.0
+      ]
+     },
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       -4.0,
+       12.3,
+       -36.5
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "0.2 mm",
+    "mm": 0.2
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body",
+    "head"
+   ]
+  },
+  {
+   "index": 16,
+   "name": "top side",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "Sketch",
+   "sketch": "top side"
+  },
+  {
+   "index": 17,
+   "name": "Extrude16",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 6.2832,
+     "bbox_mm": [
+      [
+       -19.85,
+       0.1,
+       13.3
+      ],
+      [
+       -15.35,
+       4.6,
+       13.3
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 6.2832,
+     "bbox_mm": [
+      [
+       -22.35,
+       28.4,
+       13.3
+      ],
+      [
+       -17.85,
+       32.9,
+       13.3
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 18,
+   "name": "Extrude17",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 2.8981,
+     "bbox_mm": [
+      [
+       -21.35,
+       29.4,
+       13.3
+      ],
+      [
+       -18.85,
+       31.9,
+       13.3
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 2.8981,
+     "bbox_mm": [
+      [
+       -18.85,
+       1.1,
+       13.3
+      ],
+      [
+       -16.35,
+       3.6,
+       13.3
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 2.0106,
+     "bbox_mm": [
+      [
+       -20.9,
+       29.85,
+       13.3
+      ],
+      [
+       -19.3,
+       31.45,
+       13.3
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 2.0106,
+     "bbox_mm": [
+      [
+       -18.4,
+       1.55,
+       13.3
+      ],
+      [
+       -16.8,
+       3.15,
+       13.3
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-1 mm",
+    "mm": -1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 19,
+   "name": "Extrude18",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 2.0106,
+     "bbox_mm": [
+      [
+       -20.9,
+       29.85,
+       13.3
+      ],
+      [
+       -19.3,
+       31.45,
+       13.3
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 2.0106,
+     "bbox_mm": [
+      [
+       -18.4,
+       1.55,
+       13.3
+      ],
+      [
+       -16.8,
+       3.15,
+       13.3
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-3.5 mm",
+    "mm": -3.5
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 20,
+   "name": "Extrude19",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 21,
+   "name": "Extrude20",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-16.80 mm",
+    "mm": -16.8
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 22,
+   "name": "Extrude21",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-1.00 mm",
+    "mm": -1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 23,
+   "name": "Extrude22",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       -1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       0.0
+      ],
+      [
+       -31.6,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "ThroughAllExtentDefinition"
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 24,
+   "name": "Extrude23",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       0.0
+      ],
+      [
+       -31.6,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 12.3,
+     "bbox_mm": [
+      [
+       -32.6,
+       0.0,
+       0.0
+      ],
+      [
+       -31.6,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "ToEntityExtentDefinition"
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 25,
+   "name": "Extrude24",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 12.3,
+     "bbox_mm": [
+      [
+       -1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       -1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "17 mm",
+    "mm": 17.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 26,
+   "name": "Extrude25",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": "front side",
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       -1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "ToEntityExtentDefinition"
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 27,
+   "name": "Extrude26",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-0.2 mm",
+    "mm": -0.2
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 28,
+   "name": "Extrude27",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-0.2 mm",
+    "mm": -0.2
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 29,
+   "name": "Extrude28",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-0.2 mm",
+    "mm": -0.2
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 30,
+   "name": "Extrude29",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": "top side",
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 15.0,
+     "bbox_mm": [
+      [
+       -4.0,
+       33.5,
+       13.3
+      ],
+      [
+       -1.0,
+       38.5,
+       13.3
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "ToEntityExtentDefinition"
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body",
+    "head"
+   ]
+  },
+  {
+   "index": 31,
+   "name": "Extrude30",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-19.20 mm",
+    "mm": -19.2
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 32,
+   "name": "Extrude31",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "0.20 mm",
+    "mm": 0.2
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 33,
+   "name": "Extrude32",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 12.3,
+     "bbox_mm": [
+      [
+       -1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       -1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "front side",
+     "area_mm2": 1.0,
+     "bbox_mm": [
+      [
+       -1.0,
+       12.3,
+       0.0
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "ToEntityExtentDefinition"
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 34,
+   "name": "Extrude33",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "0.20 mm",
+    "mm": 0.2
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 35,
+   "name": "Extrude34",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-0.2 mm",
+    "mm": -0.2
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 36,
+   "name": "Extrude35",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-1 mm",
+    "mm": -1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 37,
+   "name": "Extrude36",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 38,
+   "name": "Extrude37",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 39,
+   "name": "Extrude38",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": {
+    "error": "2 : InternalValidationError : res"
+   },
+   "profiles": [
+    {
+     "error": "2 : InternalValidationError : res"
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-1 mm",
+    "mm": -1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 40,
+   "name": "Extrude39",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 43.9457,
+     "bbox_mm": [
+      [
+       -25.35,
+       27.8,
+       13.3
+      ],
+      [
+       -14.85,
+       33.5,
+       13.3
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "top side",
+     "area_mm2": 33.4457,
+     "bbox_mm": [
+      [
+       -22.85,
+       0.0,
+       13.3
+      ],
+      [
+       -12.35,
+       4.7,
+       13.3
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 41,
+   "name": "Sketch4",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "Sketch",
+   "sketch": "Sketch4"
+  },
+  {
+   "index": 42,
+   "name": "Extrude40",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "0",
+   "profile_sketch": "Sketch4",
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "Sketch4",
+     "area_mm2": 19.635,
+     "bbox_mm": [
+      [
+       8.1,
+       3.65,
+       0.0
+      ],
+      [
+       13.1,
+       8.65,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-5.00 mm",
+    "mm": -5.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 43,
+   "name": "Sketch5",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "Sketch",
+   "sketch": "Sketch5"
+  },
+  {
+   "index": 44,
+   "name": "Extrude41",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "Sketch5",
+     "area_mm2": 137.9403,
+     "bbox_mm": [
+      [
+       -27.523,
+       6.3408,
+       0.0
+      ],
+      [
+       -12.0229,
+       24.1394,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch5",
+     "area_mm2": 140.1855,
+     "bbox_mm": [
+      [
+       -29.2509,
+       8.5531,
+       0.0
+      ],
+      [
+       -13.1446,
+       26.2336,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch5",
+     "area_mm2": 36.6536,
+     "bbox_mm": [
+      [
+       -9.965,
+       2.3667,
+       0.0
+      ],
+      [
+       -2.2534,
+       11.9601,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch5",
+     "area_mm2": 38.6102,
+     "bbox_mm": [
+      [
+       -10.0,
+       6.8408,
+       0.0
+      ],
+      [
+       -2.3989,
+       17.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch5",
+     "area_mm2": 27.2702,
+     "bbox_mm": [
+      [
+       -10.0715,
+       23.3154,
+       0.0
+      ],
+      [
+       -3.5001,
+       31.6151,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch5",
+     "area_mm2": 24.7791,
+     "bbox_mm": [
+      [
+       -9.7298,
+       19.7034,
+       0.0
+      ],
+      [
+       -3.2987,
+       27.439,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "ToEntityExtentDefinition"
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body",
+    "head"
+   ]
+  },
+  {
+   "index": 45,
+   "name": "Sketch6",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "Sketch",
+   "sketch": "Sketch6"
+  },
+  {
+   "index": 46,
+   "name": "Extrude42",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "Sketch6",
+     "area_mm2": 80.647,
+     "bbox_mm": [
+      [
+       18.4342,
+       1.0,
+       0.0
+      ],
+      [
+       35.5313,
+       10.434,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch6",
+     "area_mm2": 14.8333,
+     "bbox_mm": [
+      [
+       1.8785,
+       1.0384,
+       0.0
+      ],
+      [
+       6.0252,
+       8.1927,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch6",
+     "area_mm2": 77.0403,
+     "bbox_mm": [
+      [
+       15.0721,
+       1.7794,
+       0.0
+      ],
+      [
+       31.337,
+       11.2527,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch6",
+     "area_mm2": 17.8248,
+     "bbox_mm": [
+      [
+       2.7341,
+       2.8071,
+       0.0
+      ],
+      [
+       7.0,
+       11.164,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 47,
+   "name": "Sketch7",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "Sketch",
+   "sketch": "Sketch7"
+  },
+  {
+   "index": 48,
+   "name": "Extrude43",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "Sketch7",
+     "area_mm2": 31.52,
+     "bbox_mm": [
+      [
+       -30.4302,
+       2.6647,
+       0.0
+      ],
+      [
+       -23.037,
+       11.1915,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch7",
+     "area_mm2": 32.559,
+     "bbox_mm": [
+      [
+       -29.3871,
+       0.8565,
+       0.0
+      ],
+      [
+       -21.9988,
+       9.7398,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch7",
+     "area_mm2": 14.9396,
+     "bbox_mm": [
+      [
+       -9.7821,
+       0.8849,
+       0.0
+      ],
+      [
+       -6.0024,
+       8.7902,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch7",
+     "area_mm2": 16.2037,
+     "bbox_mm": [
+      [
+       -10.8751,
+       3.0546,
+       0.0
+      ],
+      [
+       -6.9388,
+       11.2875,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "1 mm",
+    "mm": 1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "head"
+   ]
+  },
+  {
+   "index": 49,
+   "name": "Sketch8",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "Sketch",
+   "sketch": "Sketch8"
+  },
+  {
+   "index": 50,
+   "name": "Extrude44",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "Sketch8",
+     "area_mm2": 23.7432,
+     "bbox_mm": [
+      [
+       -8.4969,
+       1.0,
+       0.0
+      ],
+      [
+       -2.0,
+       8.3091,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch8",
+     "area_mm2": 25.3721,
+     "bbox_mm": [
+      [
+       -10.0,
+       2.4444,
+       0.0
+      ],
+      [
+       -3.2839,
+       10.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-1 mm",
+    "mm": -1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  },
+  {
+   "index": 51,
+   "name": "Sketch9",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "Sketch",
+   "sketch": "Sketch9"
+  },
+  {
+   "index": 52,
+   "name": "Extrude45",
+   "is_group": false,
+   "suppressed": false,
+   "rolled_back": false,
+   "type": "ExtrudeFeature",
+   "healthy": true,
+   "error_message": "",
+   "operation": "1",
+   "profile_sketch": null,
+   "profiles": [
+    {
+     "kind": "Profile",
+     "sketch": "Sketch9",
+     "area_mm2": 37.8696,
+     "bbox_mm": [
+      [
+       21.2763,
+       2.6446,
+       0.0
+      ],
+      [
+       29.8528,
+       11.4756,
+       0.0
+      ]
+     ]
+    },
+    {
+     "kind": "Profile",
+     "sketch": "Sketch9",
+     "area_mm2": 36.1226,
+     "bbox_mm": [
+      [
+       22.3919,
+       0.7571,
+       0.0
+      ],
+      [
+       30.5578,
+       9.6044,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "extent_one": {
+    "kind": "distance",
+    "expression": "-1 mm",
+    "mm": -1.0
+   },
+   "extent_two": null,
+   "is_symmetric": false,
+   "taper_deg": 0.0,
+   "bodies": [
+    "body"
+   ]
+  }
+ ],
+ "progression": [
+  {
+   "after_step": 0,
+   "bodies": []
+  },
+  {
+   "after_step": 1,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 1643.34,
+     "faces": 8,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.6
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 2,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2337.06,
+     "faces": 12,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.6
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 3,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3319.83,
+     "faces": 17,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.6
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 4,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3659.31,
+     "faces": 19,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.6
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 5,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3654.82,
+     "faces": 19,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 6,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3863.92,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 7,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3863.92,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 400.98,
+     "faces": 6,
+     "bbox_mm": [
+      [
+       -32.6,
+       0.0,
+       -37.5
+      ],
+      [
+       0.0,
+       12.3,
+       -36.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 8,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3863.92,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 433.58,
+     "faces": 6,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -37.5
+      ],
+      [
+       0.0,
+       12.3,
+       -36.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 9,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3863.92,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 396.68,
+     "faces": 10,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -37.5
+      ],
+      [
+       0.0,
+       12.3,
+       -36.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 10,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3863.92,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1619.18,
+     "faces": 11,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -37.5
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 11,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3863.92,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1609.559,
+     "faces": 12,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -37.5
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 12,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3863.92,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1648.829,
+     "faces": 16,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -38.5
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 13,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3863.92,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1699.88,
+     "faces": 18,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 14,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3820.44,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.5
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1699.88,
+     "faces": 18,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 15,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3809.08,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1699.88,
+     "faces": 18,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 16,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3809.08,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1699.88,
+     "faces": 18,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 17,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3809.08,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1712.446,
+     "faces": 26,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 18,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3809.08,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1702.628,
+     "faces": 28,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 19,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3795.006,
+     "faces": 25,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1702.628,
+     "faces": 28,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 20,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3795.006,
+     "faces": 25,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2087.73,
+     "faces": 28,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 21,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3591.726,
+     "faces": 23,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2087.73,
+     "faces": 28,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 22,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3152.496,
+     "faces": 21,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2087.73,
+     "faces": 28,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 23,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3079.896,
+     "faces": 20,
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       -1.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2087.73,
+     "faces": 28,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 24,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3079.896,
+     "faces": 20,
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       -1.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2573.18,
+     "faces": 29,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 25,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3079.896,
+     "faces": 20,
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       -1.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2799.28,
+     "faces": 30,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 26,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3099.396,
+     "faces": 22,
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2799.28,
+     "faces": 30,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 27,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3093.616,
+     "faces": 22,
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2799.28,
+     "faces": 30,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 28,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3093.376,
+     "faces": 22,
+     "bbox_mm": [
+      [
+       -31.6,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2799.28,
+     "faces": 30,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 29,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3086.116,
+     "faces": 22,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2799.28,
+     "faces": 30,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 30,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3078.276,
+     "faces": 23,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2778.28,
+     "faces": 34,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 31,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3078.276,
+     "faces": 23,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2506.38,
+     "faces": 32,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 32,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3078.516,
+     "faces": 23,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       12.1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2506.38,
+     "faces": 32,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 33,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3278.716,
+     "faces": 27,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2506.38,
+     "faces": 32,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 34,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2506.38,
+     "faces": 32,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 35,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2503.54,
+     "faces": 32,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 36,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2138.738,
+     "faces": 32,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -41.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 37,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2159.159,
+     "faces": 32,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 38,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2178.008,
+     "faces": 32,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 39,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2173.296,
+     "faces": 32,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 40,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2250.687,
+     "faces": 37,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 41,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2250.687,
+     "faces": 37,
+     "bbox_mm": [
+      [
+       -32.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 42,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2348.862,
+     "faces": 39,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 43,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 3283.936,
+     "faces": 24,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 2348.862,
+     "faces": 39,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 44,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2878.496,
+     "faces": 42,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1943.423,
+     "faces": 57,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 45,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2878.496,
+     "faces": 42,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1943.423,
+     "faces": 57,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 46,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2878.496,
+     "faces": 42,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1753.078,
+     "faces": 69,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 47,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2878.496,
+     "faces": 42,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1753.078,
+     "faces": 69,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 48,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2878.496,
+     "faces": 42,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1657.855,
+     "faces": 81,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 49,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2878.496,
+     "faces": 42,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1657.855,
+     "faces": 81,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 50,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2829.381,
+     "faces": 48,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1657.855,
+     "faces": 81,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 51,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2829.381,
+     "faces": 48,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1657.855,
+     "faces": 81,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "after_step": 52,
+   "bodies": [
+    {
+     "name": "body",
+     "volume_mm3": 2755.389,
+     "faces": 54,
+     "bbox_mm": [
+      [
+       -31.4,
+       -1.0,
+       -36.3
+      ],
+      [
+       0.0,
+       13.3,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "head",
+     "volume_mm3": 1657.855,
+     "faces": 81,
+     "bbox_mm": [
+      [
+       -37.6,
+       -1.0,
+       -42.0
+      ],
+      [
+       0.0,
+       14.3,
+       0.0
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "sensitivity": {
+  "baseline": {
+   "body": {
+    "volume_mm3": 2755.389,
+    "faces": 54
+   },
+   "head": {
+    "volume_mm3": 1657.855,
+    "faces": 81
+   }
+  },
+  "steps": [
+   {
+    "index": 0,
+    "name": "front side",
+    "final": {},
+    "broken_steps": []
+   },
+   {
+    "index": 1,
+    "name": "Extrude1",
+    "final": {},
+    "broken_steps": []
+   },
+   {
+    "index": 2,
+    "name": "Extrude2",
+    "final": {
+     "body": {
+      "volume_mm3": 1096.26,
+      "faces": 6
+     },
+     "head": {
+      "volume_mm3": 622.78,
+      "faces": 11
+     },
+     "Body3": {
+      "volume_mm3": 39.729,
+      "faces": 7
+     },
+     "Body4": {
+      "volume_mm3": 50.229,
+      "faces": 7
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 3,
+    "name": "Extrude3",
+    "final": {
+     "body": {
+      "volume_mm3": 1790.023,
+      "faces": 16
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 4,
+    "name": "Extrude4",
+    "final": {
+     "body": {
+      "volume_mm3": 2749.776,
+      "faces": 23
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 5,
+    "name": "Extrude5",
+    "final": {
+     "body": {
+      "volume_mm3": 3209.13,
+      "faces": 17
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 6,
+    "name": "Extrude6",
+    "final": {
+     "body": {
+      "volume_mm3": 3205.87,
+      "faces": 17
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 7,
+    "name": "Extrude7",
+    "final": {
+     "body": {
+      "volume_mm3": 3208.33,
+      "faces": 20
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 8,
+    "name": "Extrude8",
+    "final": {
+     "body": {
+      "volume_mm3": 3208.33,
+      "faces": 20
+     },
+     "head": {
+      "volume_mm3": 400.98,
+      "faces": 6
+     },
+     "Body5": {
+      "volume_mm3": 39.729,
+      "faces": 7
+     },
+     "Body6": {
+      "volume_mm3": 50.229,
+      "faces": 7
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 9,
+    "name": "Extrude9",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1657.855,
+      "faces": 79
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 10,
+    "name": "Extrude10",
+    "final": {
+     "body": {
+      "volume_mm3": 3089.875,
+      "faces": 24
+     },
+     "head": {
+      "volume_mm3": 1108.23,
+      "faces": 13
+     },
+     "Body7": {
+      "volume_mm3": 39.729,
+      "faces": 7
+     },
+     "Body8": {
+      "volume_mm3": 50.229,
+      "faces": 7
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 11,
+    "name": "Extrude11",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1667.476,
+      "faces": 82
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 12,
+    "name": "Extrude12",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1532.977,
+      "faces": 75
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 13,
+    "name": "Extrude13",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1532.977,
+      "faces": 75
+     },
+     "Body9": {
+      "volume_mm3": 39.27,
+      "faces": 4
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 14,
+    "name": "Extrude14",
+    "final": {
+     "body": {
+      "volume_mm3": 2802.243,
+      "faces": 50
+     },
+     "head": {
+      "volume_mm3": 1657.855,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 15,
+    "name": "Extrude15",
+    "final": {
+     "body": {
+      "volume_mm3": 3152.436,
+      "faces": 26
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 16,
+    "name": "top side",
+    "final": {
+     "body": {
+      "volume_mm3": 3057.095,
+      "faces": 24
+     },
+     "head": {
+      "volume_mm3": 916.334,
+      "faces": 23
+     },
+     "head (1)": {
+      "volume_mm3": 159.436,
+      "faces": 8
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 17,
+    "name": "Extrude16",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1645.289,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 18,
+    "name": "Extrude17",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1667.673,
+      "faces": 79
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 19,
+    "name": "Extrude18",
+    "final": {
+     "body": {
+      "volume_mm3": 2769.463,
+      "faces": 50
+     },
+     "head": {
+      "volume_mm3": 1657.855,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 20,
+    "name": "Extrude19",
+    "final": {
+     "body": {
+      "volume_mm3": 3043.02,
+      "faces": 28
+     },
+     "head": {
+      "volume_mm3": 2526.127,
+      "faces": 35
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 21,
+    "name": "Extrude20",
+    "final": {
+     "body": {
+      "volume_mm3": 3287.016,
+      "faces": 29
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 22,
+    "name": "Extrude21",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1657.855,
+      "faces": 81
+     },
+     "body (1)": {
+      "volume_mm3": 439.23,
+      "faces": 6
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 23,
+    "name": "Extrude22",
+    "final": {
+     "body": {
+      "volume_mm3": 3144.096,
+      "faces": 24
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 24,
+    "name": "Extrude23",
+    "final": {
+     "body": {
+      "volume_mm3": 3043.02,
+      "faces": 28
+     },
+     "head": {
+      "volume_mm3": 664.0,
+      "faces": 13
+     },
+     "head (1)": {
+      "volume_mm3": 50.229,
+      "faces": 7
+     },
+     "head (2)": {
+      "volume_mm3": 159.436,
+      "faces": 8
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 25,
+    "name": "Extrude24",
+    "final": {
+     "body": {
+      "volume_mm3": 3066.14,
+      "faces": 29
+     },
+     "head": {
+      "volume_mm3": 951.154,
+      "faces": 30
+     },
+     "head (1)": {
+      "volume_mm3": 50.229,
+      "faces": 7
+     },
+     "head (2)": {
+      "volume_mm3": 159.436,
+      "faces": 8
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 26,
+    "name": "Extrude25",
+    "final": {
+     "body": {
+      "volume_mm3": 3055.116,
+      "faces": 21
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 27,
+    "name": "Extrude26",
+    "final": {
+     "body": {
+      "volume_mm3": 3083.736,
+      "faces": 23
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 28,
+    "name": "Extrude27",
+    "final": {
+     "body": {
+      "volume_mm3": 3078.516,
+      "faces": 23
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 29,
+    "name": "Extrude28",
+    "final": {
+     "body": {
+      "volume_mm3": 2762.649,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1657.855,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 30,
+    "name": "Extrude29",
+    "final": {
+     "body": {
+      "volume_mm3": 3043.02,
+      "faces": 28
+     },
+     "head": {
+      "volume_mm3": 951.154,
+      "faces": 30
+     },
+     "head (1)": {
+      "volume_mm3": 50.229,
+      "faces": 7
+     },
+     "head (2)": {
+      "volume_mm3": 159.436,
+      "faces": 8
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 31,
+    "name": "Extrude30",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1932.595,
+      "faces": 83
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 32,
+    "name": "Extrude31",
+    "final": {
+     "body": {
+      "volume_mm3": 3034.42,
+      "faces": 29
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 33,
+    "name": "Extrude32",
+    "final": {
+     "body": {
+      "volume_mm3": 3034.62,
+      "faces": 29
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 34,
+    "name": "Extrude33",
+    "final": {
+     "body": {
+      "volume_mm3": 3204.723,
+      "faces": 33
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 35,
+    "name": "Extrude34",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1660.695,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 36,
+    "name": "Extrude35",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 2117.879,
+      "faces": 69
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 37,
+    "name": "Extrude36",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1637.435,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 38,
+    "name": "Extrude37",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1639.006,
+      "faces": 79
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 39,
+    "name": "Extrude38",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1662.568,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 40,
+    "name": "Extrude39",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1580.464,
+      "faces": 76
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 41,
+    "name": "Sketch4",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1559.68,
+      "faces": 79
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 42,
+    "name": "Extrude40",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1559.68,
+      "faces": 79
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 43,
+    "name": "Sketch5",
+    "final": {
+     "body": {
+      "volume_mm3": 3160.828,
+      "faces": 36
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 44,
+    "name": "Extrude41",
+    "final": {
+     "body": {
+      "volume_mm3": 3160.828,
+      "faces": 36
+     },
+     "head": {
+      "volume_mm3": 2063.294,
+      "faces": 63
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 45,
+    "name": "Sketch6",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1848.201,
+      "faces": 69
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 46,
+    "name": "Extrude42",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1848.201,
+      "faces": 69
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 47,
+    "name": "Sketch7",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1753.078,
+      "faces": 69
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 48,
+    "name": "Extrude43",
+    "final": {
+     "body": {
+      "volume_mm3": 2755.389,
+      "faces": 54
+     },
+     "head": {
+      "volume_mm3": 1753.078,
+      "faces": 69
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 49,
+    "name": "Sketch8",
+    "final": {
+     "body": {
+      "volume_mm3": 2804.504,
+      "faces": 48
+     },
+     "head": {
+      "volume_mm3": 1657.855,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 50,
+    "name": "Extrude44",
+    "final": {
+     "body": {
+      "volume_mm3": 2804.504,
+      "faces": 48
+     },
+     "head": {
+      "volume_mm3": 1657.855,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 51,
+    "name": "Sketch9",
+    "final": {
+     "body": {
+      "volume_mm3": 2829.381,
+      "faces": 48
+     },
+     "head": {
+      "volume_mm3": 1657.855,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   },
+   {
+    "index": 52,
+    "name": "Extrude45",
+    "final": {
+     "body": {
+      "volume_mm3": 2829.381,
+      "faces": 48
+     },
+     "head": {
+      "volume_mm3": 1657.855,
+      "faces": 81
+     }
+    },
+    "broken_steps": []
+   }
+  ]
+ }
+}

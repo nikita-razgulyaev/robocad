@@ -13,6 +13,8 @@ from robocad.query.refs import (
     describe_face,
     resolve_selector,
     select_faces,
+    describe_edge,
+    resolve_edges,
 )
 from robocad.query.text import dims_text, feature_line, outline_lines
 from robocad.session.session import Session
@@ -106,7 +108,16 @@ def scene_query(session: Session, p: Query, actor: str) -> CommandResult:
     ctx = session.ref_context()
     selector = SELECTOR_RE.match(p.selector.strip())
     rows: list[tuple[str, str]] = []
-    if selector and selector.group("kind") in ("face", "faces"):
+    edge_rows: list[dict[str, Any]] = []
+    if selector and selector.group("kind") in ("edge", "edges"):
+        body_name, found = resolve_edges(p.selector, ctx)
+        edge_rows = [
+            {"index": e.index, "kind": e.kind, "mid": list(e.mid), "length": e.length,
+             "radius": e.radius, "direction": list(e.direction) if e.direction else None,
+             "desc": describe_edge(e), "body": body_name}
+            for e in found
+        ]
+    elif selector and selector.group("kind") in ("face", "faces"):
         build = ctx.builds.get(selector.group("scope"))
         if build is None:
             raise RoboCadError(
@@ -131,7 +142,27 @@ def scene_query(session: Session, p: Query, actor: str) -> CommandResult:
             )
         )
     lines = [f"{h} {d}" for h, d in rows] or ["0 matches"]
-    return CommandResult(_cap(lines, p.limit), {"matches": [{"h": h, "desc": d} for h, d in rows]})
+    infos = [_face_info(ctx, h) for h, _ in rows] if rows and not edge_rows else []
+    matches = [
+        {"h": h, "desc": d, **({"info": infos[i]} if infos else {})} for i, (h, d) in enumerate(rows)
+    ]
+    if edge_rows:
+        return CommandResult(
+            _cap([f"e{e['index']} {e['desc']}" for e in edge_rows], p.limit), {"edges": edge_rows}
+        )
+    return CommandResult(_cap(lines, p.limit), {"matches": matches})
+
+
+def _face_info(ctx: Any, handle: str) -> dict[str, Any]:
+    found = ctx.handles.lookup(handle)
+    assert found is not None
+    body, index = found
+    face = ctx.builds[body].shape.faces()[index]
+    return {
+        "body": body, "kind": face.kind, "centroid": list(face.centroid), "area": face.area,
+        "normal": list(face.normal) if face.normal else None,
+        "axis": list(face.axis) if face.axis else None, "radius": face.radius,
+    }
 
 
 @command("scene.measure", Measure, kind="read", summary="Distance and angle between two faces")
@@ -180,6 +211,10 @@ def scene_mass(session: Session, p: Mass, actor: str) -> CommandResult:
         grams = volume / 1000.0 * p.density_g_cm3
         text += f" mass={grams:.2f} g"
         data["mass_g"] = grams
+        _, com, inertia = shape.mass_props()
+        k = p.density_g_cm3 * 1e-3
+        data["com"] = list(com)
+        data["inertia_g_mm2"] = [[c * k for c in row] for row in inertia]
     return CommandResult(text, data)
 
 

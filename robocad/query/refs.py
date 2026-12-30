@@ -13,7 +13,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from robocad.errors import RoboCadError
-from robocad.kernel.shape import FaceInfo, Shape
+from robocad.kernel.shape import EdgeInfo, FaceInfo, Shape
 from robocad.model.params import format_number
 
 ROLE_RE = re.compile(r"^(?P<feature>f\d+):(?P<role>[A-Za-z_][\w.]*)$")
@@ -40,7 +40,7 @@ AXES = {
 TOL_LEN = 0.05
 TOL_POS = 1e-6
 REBIND_TOL = 1.0
-UNSUPPORTED_KINDS = ("edge", "edges", "vertex", "vertices", "hole", "axis", "plane")
+UNSUPPORTED_KINDS = ("vertex", "vertices", "hole", "axis", "plane")
 
 
 @dataclass
@@ -460,3 +460,118 @@ def _same_face(a: FaceInfo, b: FaceInfo) -> bool:
             and math.dist(a.centroid, b.centroid) < 1e-3
         )
     return False
+
+
+# ---- edges ---------------------------------------------------------------------
+def describe_edge(edge: EdgeInfo) -> str:
+    if edge.kind == "line" and edge.direction is not None:
+        axis = axis_label(tuple(round(abs(c), 6) * (1 if c >= 0 else -1) for c in edge.direction))  # type: ignore[arg-type]
+        if axis.startswith("-"):
+            axis = "+" + axis[1:]
+        return f"line len={format_number(edge.length)} dir={axis}"
+    if edge.kind == "circle":
+        return f"circle r={format_number(edge.radius or 0)} len={format_number(edge.length)}"
+    return f"other len={format_number(edge.length)}"
+
+
+def _edge_filter(edges: list[EdgeInfo], token: str, build: BodyBuild, ctx: RefContext) -> list[EdgeInfo]:
+    shape = build.shape
+    if token in ("all", ""):
+        return edges
+    if token == "line":
+        return [e for e in edges if e.kind == "line"]
+    if token == "circle":
+        return [e for e in edges if e.kind == "circle"]
+    if token.startswith("parallel="):
+        wanted = AXES.get("+" + token[9:].strip().upper().lstrip("+-"))
+        if wanted is None:
+            raise RoboCadError("E_INVALID_PARAM", f"parallel= expects X, Y or Z, got {token!r}")
+        return [
+            e
+            for e in edges
+            if e.direction and abs(abs(sum(a * b for a, b in zip(e.direction, wanted, strict=True))) - 1) < 1e-4
+        ]
+    if token.startswith("of="):
+        ref = token[3:].strip()
+        resolved = resolve_selector(ref, ctx)
+        if resolved.body != build.name:
+            raise RoboCadError("E_INVALID_PARAM", f"face {ref} belongs to {resolved.body}, not {build.name}")
+        idx = set(shape.face_edge_indices(resolved.face.index))
+        return [e for e in edges if e.index in idx]
+    for key, attr in (("d=", "d"), ("r=", "r")):
+        if token.startswith(key):
+            value = float(token[len(key) :])
+            return [
+                e
+                for e in edges
+                if e.radius is not None
+                and abs(e.radius * (2 if attr == "d" else 1) - value) <= TOL_LEN
+            ]
+    m = re.match(r"^longer\s*>\s*([\d.]+)$", token)
+    if m:
+        return [e for e in edges if e.length > float(m.group(1))]
+    m = re.match(r"^shorter\s*<\s*([\d.]+)$", token)
+    if m:
+        return [e for e in edges if e.length < float(m.group(1))]
+    if token.startswith("pick="):
+        numbers = [float(v) for v in re.findall(r"-?\d+(?:\.\d+)?(?:e-?\d+)?", token[5:])]
+        if len(numbers) % 3 or not numbers:
+            raise RoboCadError("E_INVALID_PARAM", "pick= expects points like pick=((x,y,z),(x,y,z))")
+        chosen: dict[int, EdgeInfo] = {}
+        for i in range(0, len(numbers), 3):
+            point = (numbers[i], numbers[i + 1], numbers[i + 2])
+            if edges:
+                best = min(edges, key=lambda e: math.dist(e.mid, point))
+                chosen[best.index] = best
+        return list(chosen.values())
+    if token.startswith("near="):
+        point = _parse_triplet(token[5:])
+        if not edges:
+            return []
+        best = min(math.dist(e.mid, point) for e in edges)
+        return [e for e in edges if math.dist(e.mid, point) - best <= TOL_POS]
+    raise RoboCadError(
+        "E_INVALID_PARAM",
+        f"unknown edge filter {token!r}",
+        hint="filters: all line circle parallel=Z of=<face ref> r= d= longer>N shorter<N near=(x,y,z) nth(k) top bottom left right front back",
+    )
+
+
+def select_edges(build: BodyBuild, filter_text: str, ctx: RefContext) -> list[EdgeInfo]:
+    edges = list(build.shape.edges())
+    extremes: list[str] = []
+    nth: int | None = None
+    for token in _split_filters(filter_text):
+        if token in EXTREMES:
+            extremes.append(token)
+        elif token.startswith("nth(") and token.endswith(")"):
+            nth = int(token[4:-1])
+        else:
+            edges = _edge_filter(edges, token, build, ctx)
+    for word in extremes:
+        axis, sign = EXTREMES[word]
+        if not edges:
+            break
+        best = max(e.mid[axis] * sign for e in edges)
+        edges = [e for e in edges if abs(e.mid[axis] * sign - best) <= TOL_POS]
+    if nth is not None:
+        ordered = sorted(edges, key=lambda e: (*(round(c, 6) for c in e.mid), e.length))
+        edges = [ordered[nth]] if 0 <= nth < len(ordered) else []
+    return edges
+
+
+def resolve_edges(ref_text: str, ctx: RefContext) -> tuple[str, list[EdgeInfo]]:
+    """`Body.edges(filters)` -> (body, edges). Пустой результат — ошибка."""
+    text = ref_text.strip()
+    selector = SELECTOR_RE.match(text)
+    if not selector or selector.group("kind") not in ("edge", "edges"):
+        raise RoboCadError(
+            "E_INVALID_PARAM",
+            f"cannot parse edge selector {ref_text!r}",
+            hint="use Body.edges(parallel=Z) / Body.edges(of=f2:top) / Body.edges(near=(x,y,z))",
+        )
+    build = _require_body(ctx, selector.group("scope"))
+    edges = select_edges(build, selector.group("filters"), ctx)
+    if not edges:
+        raise RoboCadError("E_REF_UNRESOLVED", f"{text} matched no edge", hint="loosen the filters")
+    return build.name, edges

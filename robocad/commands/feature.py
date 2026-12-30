@@ -24,11 +24,17 @@ from robocad.session.session import Session
 
 class Extrude(Params):
     profile: str
-    distance: Expr
+    distance: Expr = 0
     mode: Literal["new", "join", "cut"] = "new"
     symmetric: bool = False
     name: str | None = None
     target: str | None = None
+    targets: list[str] | None = None  # несколько тел сразу (вырез через оба тела)
+    extent: Literal["distance", "through_all", "to_face"] = "distance"
+    direction: Literal["auto", "forward", "backward", "both"] = "auto"  # для through_all
+    to_face: str | None = None  # для extent=to_face: ссылка на плоскую грань, до которой тянуть
+    to_offset: Expr = 0  # смещение за грань (мм)
+    pick: list[tuple[Expr, Expr]] | None = None  # какие контуры выдавливать: точки в координатах эскиза
 
 
 class Hole(Params):
@@ -91,6 +97,12 @@ def feature_extrude(session: Session, p: Extrude, actor: str) -> CommandResult:
     session.ensure_unlocked(actor, *lock_keys(session, part, sketch))
     if p.target:
         session.ensure_unlocked(actor, p.target)
+    for t in p.targets or []:
+        session.ensure_unlocked(actor, t)
+    if p.extent == "to_face" and not p.to_face:
+        raise RoboCadError("E_INVALID_PARAM", "extent=to_face needs to_face (a planar face reference)")
+    if p.extent == "distance" and p.distance in (0, "0", "") and not p.symmetric:
+        raise RoboCadError("E_INVALID_PARAM", "extrude needs a distance (or extent=through_all / to_face)")
     fid = session.model.alloc_id("f")
     name = p.name or (f"Body{fid[1:]}" if p.mode == "new" else f"Extrude{fid[1:]}")
     require_name(name, "feature")
@@ -106,15 +118,28 @@ def feature_extrude(session: Session, p: Extrude, actor: str) -> CommandResult:
     }
     if p.target:
         feature["target"] = p.target
+    if p.targets:
+        feature["targets"] = list(p.targets)
+    if p.extent != "distance":
+        feature["extent"] = p.extent
+        feature["direction"] = p.direction
+    if p.extent == "to_face":
+        from robocad.commands.common import face_binding
+
+        feature["to_binding"] = face_binding(session, str(p.to_face))
+        feature["to_ref"] = p.to_face
+        feature["to_offset"] = p.to_offset
+    if p.pick:
+        feature["pick"] = [list(pt) for pt in p.pick]
     if p.mode == "new":
         feature["body"] = session.model.alloc_id("b")
     part["features"].append(feature)
     recompute_or_raise(session, fid)
     values = session.result.values
-    dist = num(p.distance, values)
-    sign = "" if dist.startswith("-") else "+"
+    dist = num(p.distance, values) if p.extent == "distance" else p.extent
+    sign = "" if dist.startswith("-") or p.extent != "distance" else "+"
     mode_text = "new_body" if p.mode == "new" else p.mode
-    body_name = name if p.mode == "new" else (p.target or next(iter(session.result.builds)))
+    body_name = name if p.mode == "new" else ((p.targets or [p.target])[0] or next(iter(session.result.builds)))
     line = f"+{fid} extrude {name} {sign}{dist} {mode_text}"
     text = f"{line} | {dims_text(session.result.builds[body_name])}"
     return CommandResult(text, {"id": fid, "body": feature.get("body")}, [line], [fid])
@@ -133,14 +158,10 @@ def feature_hole(session: Session, p: Hole, actor: str) -> CommandResult:
     resolved = resolve_selector(p.face, session.ref_context())
     ctx = session.ref_context()
     binding = make_binding(p.face, resolved, ctx)
-    body_feature = next(
-        (
-            f
-            for _, f in session.model.all_features()
-            if f["type"] == "extrude" and f.get("mode") == "new" and f["name"] == resolved.body
-        ),
-        None,
-    )
+    from robocad.commands.common import body_creator
+
+    created = body_creator(session, resolved.body)
+    body_feature = created[1] if created else None
     keys = [resolved.body] + ([body_feature["id"], body_feature["body"]] if body_feature else [])
     session.ensure_unlocked(actor, *keys)
     part = session.model.default_part()
@@ -172,8 +193,17 @@ def feature_hole(session: Session, p: Hole, actor: str) -> CommandResult:
 
 
 _EDITABLE = {
-    "extrude": ("distance", "symmetric"),
+    "extrude": ("distance", "symmetric", "direction", "to_offset"),
+    "pushpull": ("distance", "mode"),
     "hole": ("at", "diameter", "depth"),
+    "revolve": ("angle", "axis"),
+    "fillet": ("radius", "edges"),
+    "chamfer": ("length", "edges"),
+    "shell": ("thickness",),
+    "pattern": ("count", "spacing", "direction", "angle", "axis", "center"),
+    "mirror": ("offset", "plane"),
+    "plane": ("offset",),
+    "boolean": ("op", "keep_tool"),
 }
 
 
@@ -191,7 +221,7 @@ def feature_edit(session: Session, p: FeatureEdit, actor: str) -> CommandResult:
     changes = []
     for key, value in p.set.items():
         changes.append(f"{key}:{feature[key]}->{value}")
-        feature[key] = list(value) if key == "at" else value
+        feature[key] = list(value) if key in ("at", "center") else value
     recompute_or_raise(session, feature["id"])
     line = f"~{feature['id']} " + " ".join(changes)
     return CommandResult(line, None, [line], [feature["id"]])

@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "RoboCAD",
+  "description": {
+    "": "Выгрузка досье детали (таймлайн, параметры, эскизы, тела, STL/STEP) для анализа в RoboCAD"
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

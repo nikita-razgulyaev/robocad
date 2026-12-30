@@ -1,0 +1,2 @@
+[console_scripts]
+robocad = robocad.server.cli:main

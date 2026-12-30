@@ -28,6 +28,7 @@ def new_state(name: str = "untitled") -> dict[str, Any]:
         "parts": [],
         "names": {},  # named refs: "Scope.name" -> binding
         "locks": [],  # ids locked as human_owned (params use their name)
+        "robot": {"links": [], "joints": []},  # звенья и шарниры (см. commands/robot.py)
     }
 
 
@@ -103,11 +104,16 @@ class Model:
                 return part, feature
         return None
 
+    @property
+    def robot(self) -> dict[str, Any]:
+        robot: dict[str, Any] = self.state.setdefault("robot", {"links": [], "joints": []})
+        return robot
+
     def body_names(self) -> list[str]:
         return [
             f["name"]
             for _, f in self.all_features()
-            if f["type"] == "extrude" and f.get("mode") == "new"
+            if f["type"] in ("extrude", "revolve", "import") and f.get("mode") == "new"
         ]
 
     # ---- locks --------------------------------------------------------

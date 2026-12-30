@@ -77,9 +77,10 @@ def scene_tree(session: Session, p: Tree, actor: str) -> CommandResult:
                     "suppressed": bool(feature.get("suppressed")),
                     "line": feature_line(feature, result.values, model, result),
                     "body": feature.get("body"),
+                    "props": {k: v for k, v in feature.items() if k not in ("binding", "data")},
                 }
             )
-            if feature["type"] == "extrude" and feature.get("mode") == "new":
+            if feature["type"] in ("extrude", "revolve", "import") and feature.get("mode") == "new":
                 build = result.builds.get(feature["name"])
                 low, high = build.shape.bbox() if build else ((0, 0, 0), (0, 0, 0))
                 bodies.append(
@@ -93,6 +94,7 @@ def scene_tree(session: Session, p: Tree, actor: str) -> CommandResult:
                         "locked": model.is_locked(feature["name"])
                         or model.is_locked(feature["body"]),
                         "valid": build is not None,
+                        "consumed": feature["name"] in result.consumed,
                     }
                 )
         parts.append(
@@ -106,6 +108,8 @@ def scene_tree(session: Session, p: Tree, actor: str) -> CommandResult:
         "names": sorted(model.state["names"]),
         "warnings": result.warnings,
         "param_error": result.param_error.detail if result.param_error else None,
+        "marker": session.marker,
+        "total_steps": sum(len(pt["features"]) for pt in parts),
     }
     count = sum(len(pt["bodies"]) for pt in parts)
     return CommandResult(f"tree rev {session.rev}: {len(parts)} parts, {count} bodies", data)

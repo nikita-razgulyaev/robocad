@@ -32,13 +32,15 @@ def run_stdio(session: Session | None = None) -> None:
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="robocad", description="RoboCAD headless core")
-    sub = parser.add_subparsers(dest="mode", required=True)
+    sub = parser.add_subparsers(dest="mode", required=False)
     cli = sub.add_parser("cli", help="JSON-RPC over stdio")
     cli.add_argument("--stdio", action="store_true", required=True)
     gui = sub.add_parser("gui", help="start the core and open the UI window")
     gui.add_argument("--no-window", action="store_true", help="print the URL instead of opening it")
     sub.add_parser("serve", help="WebSocket JSON-RPC on 127.0.0.1 (needs ROBOCAD_TOKEN)")
     args = parser.parse_args(argv)
+    if args.mode is None:
+        args.mode, args.no_window = "gui", False
     if args.mode == "cli":
         run_stdio()
     elif args.mode == "gui":

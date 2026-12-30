@@ -1,0 +1,12 @@
+# RoboCAD — зависимости (Python 3.11 или 3.12)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+websockets>=12
+pydantic>=2.6
+numpy>=1.26
+scipy>=1.11
+python-solvespace>=3.0
+build123d>=0.5
+Pillow>=10
+pywebview>=5.0
+pywinpty>=2.0; sys_platform == "win32"   # встроенный терминал (ConPTY) в Windows

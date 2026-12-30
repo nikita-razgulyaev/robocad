@@ -109,7 +109,15 @@ def execute(
             hint=f"call changes.since({meta['expect_rev']}) to see what changed",
         )
 
+    if spec.name in ("project.open", "project.new") and session.marker is not None:
+        session.marker = None
     if spec.kind == "mutate":
+        if session.marker is not None:
+            raise RoboCadError(
+                "E_INVALID_PARAM",
+                "the timeline marker is not at the end: editing is disabled while looking at an earlier step",
+                hint='call timeline.marker with {"position": null} to return to the end',
+            )
         result = _run_mutation(session, spec, params, actor)
     else:
         if (

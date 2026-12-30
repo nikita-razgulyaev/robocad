@@ -37,12 +37,48 @@ class CircleMacro(BaseModel):
     fix_center: bool = True
 
 
-Macro = RectMacro | CircleMacro
+class PolygonMacro(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    t: Literal["polygon"]
+    c: tuple[Expr, Expr]
+    d: Expr  # диаметр описанной окружности
+    n: Expr = 6
+    angle: Expr = 0
+
+
+class SlotMacro(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    t: Literal["slot"]
+    c: tuple[Expr, Expr]
+    length: Expr  # полная длина паза от края до края
+    width: Expr
+    angle: Expr = 0
+
+
+class RoundRectMacro(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    t: Literal["rrect"]
+    origin: tuple[Expr, Expr]
+    w: Expr
+    h: Expr
+    r: Expr
+
+
+class PolyMacro(BaseModel):
+    """Произвольный замкнутый многоугольник по точкам (треугольные окна, ёлочки, контуры из STL)."""
+
+    model_config = ConfigDict(extra="forbid")
+    t: Literal["poly"]
+    points: list[tuple[Expr, Expr]]
+
+
+Macro = RectMacro | CircleMacro | PolygonMacro | SlotMacro | RoundRectMacro | PolyMacro
+LETTERS = {"rect": "R", "circle": "C", "polygon": "P", "slot": "S", "rrect": "Q", "poly": "L"}
 
 
 class SketchCreate(Params):
     name: str
-    plane: str = "XY"
+    plane: str = "XY"  # XY | XZ | YZ | имя плоскости (feature.plane) | ссылка на плоскую грань
     part: str | None = None
 
 
@@ -93,12 +129,19 @@ def _status(session: Session, feature: dict[str, Any]) -> str:
 def sketch_create(session: Session, p: SketchCreate, actor: str) -> CommandResult:
     require_name(p.name, "sketch")
     ensure_unique_name(session, p.name)
-    if p.plane not in PLANES:
-        raise RoboCadError(
-            "E_INVALID_PARAM",
-            f"plane must be one of {PLANES}",
-            hint="face planes are not supported yet",
+    extra: dict[str, Any] = {}
+    plane = p.plane
+    if plane not in PLANES:
+        named = next(
+            (f for _, f in session.model.all_features() if f["type"] == "plane" and f["name"] == plane),
+            None,
         )
+        if named is None:
+            from robocad.commands.common import face_binding
+
+            extra["plane_binding"] = face_binding(session, plane)
+            extra["plane_ref"] = plane
+            plane = "FACE"
     part = session.model.find_part(p.part) if p.part else session.model.default_part()
     if part is None:
         raise RoboCadError("E_UNKNOWN_ID", f"no part {p.part!r}")
@@ -110,9 +153,10 @@ def sketch_create(session: Session, p: SketchCreate, actor: str) -> CommandResul
             "type": "sketch",
             "name": p.name,
             "sketch_id": sid,
-            "plane": p.plane,
+            "plane": plane,
             "entities": [],
-            "counters": {"R": 0, "C": 0},
+            "counters": {"R": 0, "C": 0, "P": 0, "S": 0, "Q": 0, "L": 0},
+            **extra,
         }
     )
     line = f"+{fid} sketch {p.name} {p.plane}"
@@ -124,8 +168,8 @@ def sketch_add(session: Session, p: SketchAdd, actor: str) -> CommandResult:
     feature = _find(session, p.sketch, actor)
     ids: list[str] = []
     for macro in p.entities:
-        letter = "R" if macro.t == "rect" else "C"
-        feature["counters"][letter] += 1
+        letter = LETTERS[macro.t]
+        feature["counters"][letter] = feature["counters"].get(letter, 0) + 1
         entity: dict[str, Any] = macro.model_dump()
         entity["id"] = f"{letter}{feature['counters'][letter]}"
         feature["entities"].append(entity)
@@ -152,12 +196,18 @@ def sketch_dimension(session: Session, p: SketchDimension, actor: str) -> Comman
     feature = _find(session, p.sketch, actor)
     entity_id, _, field = p.target.partition(".")
     entity = next((e for e in feature["entities"] if e["id"] == entity_id), None)
-    allowed = {"rect": ("w", "h"), "circle": ("d",)}
+    allowed = {
+        "rect": ("w", "h"),
+        "circle": ("d",),
+        "polygon": ("d", "n", "angle"),
+        "slot": ("length", "width", "angle"),
+        "rrect": ("w", "h", "r"),
+    }
     if entity is None or field not in allowed.get(entity["t"], ()):
         raise RoboCadError(
             "E_INVALID_PARAM",
             f"cannot dimension {p.target!r}",
-            hint="targets: <rect id>.w, <rect id>.h, <circle id>.d",
+            hint="targets: R1.w R1.h C1.d P1.d P1.n S1.length S1.width Q1.r ...",
         )
     old = entity[field]
     entity[field] = p.expr

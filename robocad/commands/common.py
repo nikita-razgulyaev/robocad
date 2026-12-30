@@ -65,10 +65,31 @@ def recompute_or_raise(session: Session, *feature_ids: str) -> None:
             raise feature_result.error
 
 
+BODY_FEATURES = ("extrude", "revolve", "import")
+
+
+def body_creator(session: Session, name: str) -> tuple[Part, Feature] | None:
+    """Часть и элемент, создавший тело `name` (выдавливание или вращение в режиме new)."""
+    for part, feature in session.model.all_features():
+        if feature["type"] in BODY_FEATURES and feature.get("mode") == "new":
+            if name in (feature["name"], feature.get("body")):
+                return part, feature
+    return None
+
+
+def face_binding(session: Session, ref: str) -> dict[str, Any]:
+    """Разобрать ссылку на грань сейчас и вернуть устойчивую привязку для хранения в элементе."""
+    from robocad.query.refs import make_binding, resolve_selector
+
+    ctx = session.ref_context()
+    resolved = resolve_selector(ref, ctx)
+    return make_binding(ref, resolved, ctx)
+
+
 def resolve_body_name(session: Session, key: str) -> str:
     """Body by name or id (b1)."""
     for _, feature in session.model.all_features():
-        if feature["type"] == "extrude" and feature.get("mode") == "new":
+        if feature["type"] in BODY_FEATURES and feature.get("mode") == "new":
             if key in (feature["name"], feature["body"]):
                 return str(feature["name"])
     raise RoboCadError(
